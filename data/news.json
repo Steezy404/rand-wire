@@ -1,0 +1,801 @@
+{
+ "schema": 1,
+ "edition": {
+  "issued": "2026-12-08T20:05:00+02:00",
+  "label": "Tuesday evening edition",
+  "next": "2026-12-09T06:47:00+02:00"
+ },
+ "lead": {
+  "title": "Gold Fields walks away from its Northern Star bid as Washington sends fresh AGOA demands, with markets on hold for Wednesday's Fed decision",
+  "dek": "Gold Fields withdrew its revised offer for Northern Star after the Australian board refused to engage or open its books, and its shares rose about 2%. Pretoria now has 24 days to answer a new US letter on AGOA eligibility, while the rand held near R17.37 and bonds were steady ahead of an expected 25 bp Fed hike."
+ },
+ "mood": {
+  "score": 46,
+  "label": "Guarded",
+  "why": "A steady rand and bond market, Brent below $90 and an end to Gold Fields' costly takeover pursuit offer some support. New US trade demands weeks before AGOA access ends, Johannesburg's cash crunch and a near-certain US rate hike keep sentiment cautious."
+ },
+ "market": [
+  {
+   "name": "USD/ZAR",
+   "value": "17.37",
+   "change": "",
+   "dir": "flat",
+   "note": "Tuesday 8 Dec, 06:26 GMT, little changed on the day (Reuters via CNBC Africa)"
+  },
+  {
+   "name": "EUR/ZAR",
+   "value": "18.86",
+   "change": "",
+   "dir": "flat",
+   "note": "Tuesday 8 Dec early reference rate (EBNewsDaily)"
+  },
+  {
+   "name": "GBP/ZAR",
+   "value": "22.63",
+   "change": "",
+   "dir": "flat",
+   "note": "Tuesday 8 Dec early reference rate (EBNewsDaily)"
+  },
+  {
+   "name": "JSE Top 40",
+   "value": "102,115",
+   "change": "+0.20%",
+   "dir": "up",
+   "note": "Tuesday 8 Dec, session time not stated (Rio Times Africa brief)"
+  },
+  {
+   "name": "R2035 bond",
+   "value": "8.60%",
+   "change": "",
+   "dir": "flat",
+   "note": "Tuesday 8 Dec, steady in early deals (Reuters via CNBC Africa)"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,784",
+   "change": "+0.2%",
+   "dir": "up",
+   "note": "Spot $3,783.56, Tuesday 8 Dec 14:33 GMT; touched $3,822.83 on Monday, highest since 18 Nov (Reuters via Business Recorder)"
+  },
+  {
+   "name": "Platinum",
+   "value": "$1,356",
+   "change": "-1.1%",
+   "dir": "down",
+   "note": "Spot $1,356.28, Tuesday 8 Dec 14:33 GMT (Reuters via Business Recorder)"
+  },
+  {
+   "name": "Brent oil",
+   "value": "$89.88",
+   "change": "",
+   "dir": "flat",
+   "note": "Tuesday 8 Dec, about 14:00 SAST; earlier hit $89.34, lowest since 24 Nov (JournalArta)"
+  },
+  {
+   "name": "Repo rate",
+   "value": "7.25%",
+   "change": "held 19 Nov",
+   "dir": "flat",
+   "note": "October CPI 5.2% (Stats SA); November CPI due 15 Dec, next MPC 28 Jan"
+  }
+ ],
+ "sectors": [
+  {
+   "name": "SA bonds",
+   "tilt": 0,
+   "why": "Lower oil and a steady rand help, but a US hike, AGOA uncertainty and Friday's Fitch review keep yields near 8.6%."
+  },
+  {
+   "name": "Banks",
+   "tilt": 0,
+   "why": "Rates near their peak help, but weak business confidence and municipal payment strain in Johannesburg weigh."
+  },
+  {
+   "name": "Listed property",
+   "tilt": 1,
+   "why": "The R14.3bn Sandton City sale underlines prime mall values, though Johannesburg's finances are a risk for Gauteng landlords."
+  },
+  {
+   "name": "Gold miners",
+   "tilt": 2,
+   "why": "Gold near $3,780 supports margins, and Gold Fields' exit from its Northern Star pursuit removes deal risk for its shareholders."
+  },
+  {
+   "name": "PGM miners",
+   "tilt": 0,
+   "why": "Platinum slipped 1.1% to about $1,356 and Thursday's mining data may show output still weak."
+  },
+  {
+   "name": "Energy & chemicals",
+   "tilt": 0,
+   "why": "Brent below $90 eases fuel costs and points to a January petrol cut, but trims Sasol's fuel margins."
+  },
+  {
+   "name": "Food & general retail",
+   "tilt": -1,
+   "why": "Cheaper fuel would help shoppers, but weak confidence and Gauteng service problems weigh on spending."
+  },
+  {
+   "name": "Agriculture & food producers",
+   "tilt": -1,
+   "why": "China demand is a tailwind, but new US demands before the AGOA exit, El Nino risk and input costs weigh."
+  },
+  {
+   "name": "Autos & logistics",
+   "tilt": -2,
+   "why": "Transnet's container terminals are back up after malware, but backlogs persist and AGOA duty-free access ends on 1 January."
+  },
+  {
+   "name": "Construction, steel & manufacturing",
+   "tilt": -2,
+   "why": "Building confidence fell to 35 and the factory PMI is contracting, keeping order books thin."
+  }
+ ],
+ "stories": [
+  {
+   "id": "gold-fields-withdraws-nst-dec-2026",
+   "title": "Gold Fields withdraws its revised Northern Star offer after the board refuses to engage",
+   "category": "Mining",
+   "published": "2026-12-08",
+   "summary": "Northern Star's board unanimously rejected Gold Fields' improved proposal, which valued it at about A$27.62 a share with an extra A$2.50 in cash, and declined to grant due diligence access. Gold Fields then withdrew the offer, saying it could not progress without engagement and would stay disciplined. Gold Fields shares were about 2% higher on Tuesday afternoon, while Northern Star fell 1% in Sydney. Activist Elliott, which holds over 6% of Northern Star, had pushed for talks.",
+   "impact": {
+    "direction": "positive",
+    "magnitude": 2,
+    "horizon": "days to weeks",
+    "text": "Removing the prospect of heavy share issuance and a large cash outlay eases dilution worries for Gold Fields holders, though the group loses a route to scale in Australia."
+   },
+   "stocks": [
+    {
+     "ticker": "GFI",
+     "name": "Gold Fields",
+     "effect": "up",
+     "why": "Dilution and deal-cost risk falls away"
+    },
+    {
+     "ticker": "HAR",
+     "name": "Harmony Gold",
+     "effect": "watch",
+     "why": "Sector re-rating hinges on gold and M&A appetite"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Mining.com.au",
+     "url": "https://mining.com.au/gold-fields-withdraws-bid-to-buy-northern-star/"
+    },
+    {
+     "name": "Northern Star ASX announcement",
+     "url": "https://www.nsrltd.com/media/zr4d0so2/northern-star-rejects-gold-fields-revised-proposal-08-12-2026.pdf"
+    },
+    {
+     "name": "Business Day",
+     "url": "https://www.businessday.co.za/companies/2026-12-08-not-sweet-enough-northern-star-rejects-gold-fields-revised-offer/"
+    }
+   ]
+  },
+  {
+   "id": "agoa-us-letter-dec-2026",
+   "title": "US sends a new letter of demands on AGOA as South Africa's duty-free access nears its 1 January end",
+   "category": "Politics",
+   "published": "2026-12-08",
+   "summary": "Trade minister Parks Tau said Pretoria had received a fresh US letter listing outstanding issues on AGOA eligibility and had not yet reviewed it; South Africa has 24 days to respond. He pointed to concessions already made on US poultry and pork access. AGOA preferences cover about $1.7bn of exports, roughly 10% of shipments to the US, and analysts estimate losing them adds about 3.4% in tariffs rather than blocking trade. Vehicles, citrus, wine and macadamias are most exposed.",
+   "impact": {
+    "direction": "negative",
+    "magnitude": 2,
+    "horizon": "weeks to months",
+    "text": "A negotiated reprieve would be a tailwind for exporters and the rand, while a hard exit on 1 January adds costs for carmakers and fruit and wine producers."
+   },
+   "stocks": [
+    {
+     "ticker": "MTH",
+     "name": "Motus",
+     "effect": "watch",
+     "why": "Vehicle trade with the US faces higher tariffs"
+    },
+    {
+     "ticker": "ARL",
+     "name": "Astral Foods",
+     "effect": "watch",
+     "why": "US poultry access concessions could add import competition"
+    },
+    {
+     "ticker": "RCL",
+     "name": "RCL Foods",
+     "effect": "watch",
+     "why": "Chicken business exposed to US poultry concessions"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SA People",
+     "url": "https://www.sapeople.com/news/south-africa-new-united-states-demands-24-days-left-on-agoa-parks-tau/"
+    },
+    {
+     "name": "News24",
+     "url": "https://www.news24.com/business/economy/us-sends-sa-an-agoa-letter-of-demand-20261208-0547"
+    }
+   ]
+  },
+  {
+   "id": "fed-week-oil-gold-dec8-2026",
+   "title": "Gold firms and oil holds near $90 as markets wait on Wednesday's Fed hike",
+   "category": "Markets",
+   "published": "2026-12-08",
+   "summary": "Spot gold rose 0.2% to about $3,784 an ounce on Tuesday afternoon after touching $3,822.83 on Monday, its highest since 18 November, while platinum fell 1.1% to about $1,356. Brent steadied near $89.88 after earlier hitting $89.34, its lowest since 24 November, on forecasts of a 2027 oil glut and Saudi price cuts for Asian buyers. Markets price a 95% chance of a 25 bp US hike on Wednesday, and US CPI follows on Thursday. The rand was little changed near R17.37 and the R2035 yield held at 8.6%.",
+   "impact": {
+    "direction": "mixed",
+    "magnitude": 2,
+    "horizon": "days to weeks",
+    "text": "Cheaper oil supports South Africa's trade balance, inflation outlook and the January petrol cut, while a hawkish Fed message could weigh on the rand, bonds and gold."
+   },
+   "stocks": [
+    {
+     "ticker": "SOL",
+     "name": "Sasol",
+     "effect": "down",
+     "why": "Lower oil prices trim fuel and chemical margins"
+    },
+    {
+     "ticker": "GFI",
+     "name": "Gold Fields",
+     "effect": "watch",
+     "why": "Gold firm near $3,780 ahead of the Fed"
+    },
+    {
+     "ticker": "IMP",
+     "name": "Impala Platinum",
+     "effect": "watch",
+     "why": "Platinum slipped 1.1% on Tuesday"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Recorder (Reuters)",
+     "url": "https://www.brecorder.com/news/40452645/gold-edges-up-as-traders-brace-for-feds-final-rate-decision-of-the-year"
+    },
+    {
+     "name": "JournalArta",
+     "url": "https://journalarta.com/en/2026/12/08/brent-crude-steady-89-barrel-oil-glut-fears-december-8/"
+    },
+    {
+     "name": "CNBC Africa (Reuters)",
+     "url": "https://www.cnbcafrica.com/2026/south-african-rand-treads-water-as-focus-turns-to-fed-decision"
+    }
+   ]
+  },
+  {
+   "id": "araxi-interim-dec-2026",
+   "title": "Araxi skips its interim dividend as payment terminal sales slump",
+   "category": "Technology",
+   "published": "2026-12-08",
+   "summary": "Araxi, formerly Capital Appreciation, said revenue fell 4% to R626.7m in the six months to September and headline earnings per share dropped 61% to 3.03 cents, with no interim dividend against 4.5 cents a year earlier. Bank clients cut spending on card terminals and repairs amid weak retail and uncertainty over the SARB's payments modernisation programme. The group has started a cost and capacity realignment and expects new products at Pay@ and Halo Dot to help the second half.",
+   "impact": {
+    "direction": "negative",
+    "magnitude": 1,
+    "horizon": "weeks to months",
+    "text": "The result signals banks are delaying payments hardware spending until SARB reforms are clearer, a headwind for smaller fintech suppliers."
+   },
+   "stocks": [
+    {
+     "ticker": "AXX",
+     "name": "Araxi",
+     "effect": "down",
+     "why": "Earnings and dividend cut on weak terminal demand"
+    },
+    {
+     "ticker": "LSK",
+     "name": "Lesaka Technologies",
+     "effect": "watch",
+     "why": "Merchant payments peer exposed to same reforms"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The National",
+     "url": "https://thenational.co.za/news/2026-12-08-araxi-earnings-fall-on-weak-payments-division-performance/"
+    },
+    {
+     "name": "News24",
+     "url": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735"
+    }
+   ]
+  },
+  {
+   "id": "transnet-cyber-dec-2026",
+   "title": "Transnet says all container terminals have resumed after malware, but Durban's backlog still runs into January",
+   "category": "Logistics",
+   "published": "2026-12-08",
+   "summary": "Transnet said on Tuesday that all its container terminals had resumed operations, a day after Durban's Pier 1 came back online following the malware attack detected on 4 December. The incident had forced a force majeure declaration across five container terminals; early checks indicate no company data was compromised. The separately run Durban Gateway Terminal was not hit but still faces delays from an August system glitch expected to last into January, and Agbiz says port backlogs helped drive a slump in farmers' export expectations.",
+   "impact": {
+    "direction": "mixed",
+    "magnitude": 1,
+    "horizon": "days to weeks",
+    "text": "A quick restart limits the damage, though cargo that piled up over the weekend adds to peak-season delays for importers and fruit exporters."
+   },
+   "stocks": [
+    {
+     "ticker": "SHP",
+     "name": "Shoprite",
+     "effect": "watch",
+     "why": "Festive-season imports depend on Durban throughput"
+    },
+    {
+     "ticker": "BVT",
+     "name": "Bidvest",
+     "effect": "watch",
+     "why": "Freight and port services exposed to Durban delays"
+    },
+    {
+     "ticker": "KAP",
+     "name": "KAP",
+     "effect": "watch",
+     "why": "Logistics and manufacturing units face supply delays"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Rio Times",
+     "url": "https://www.riotimesonline.com/africa-intelligence-brief-tuesday-december-8-2026/"
+    },
+    {
+     "name": "Business Day (Reuters)",
+     "url": "https://www.businessday.co.za/news/2026-12-06-transnet-port-terminals-hit-by-cybersecurity-incident/"
+    },
+    {
+     "name": "Business Day",
+     "url": "https://www.businessday.co.za/economy/2026-12-07-transnet-restores-operating-system-after-cyberattack-hits-container-terminals/"
+    }
+   ]
+  },
+  {
+   "id": "joburg-finances-dec-2026",
+   "title": "Johannesburg has cash for about eight days as Mashaba targets R100m a week in collections",
+   "category": "Politics",
+   "published": "2026-12-07",
+   "summary": "Johannesburg mayor Herman Mashaba said the city holds cash for about eight days of operating costs, far below the 30 days Treasury recommends, and owes creditors about R14bn while residents and businesses owe it R78bn. His 100-day plan aims to collect R100m a week and lift the collection rate to at least 90%, with talks under way on the city's Eskom debt. The infrastructure backlog is put at R220bn, the city was downgraded by GCR the week before, and City Power workers have begun a pay strike.",
+   "impact": {
+    "direction": "negative",
+    "magnitude": 2,
+    "horizon": "months",
+    "text": "The city produces about 16% of GDP, so service failures and tougher collections weigh on Gauteng businesses, landlords and lenders exposed to municipal payments."
+   },
+   "stocks": [
+    {
+     "ticker": "RDF",
+     "name": "Redefine Properties",
+     "effect": "watch",
+     "why": "Large Johannesburg office and retail exposure"
+    },
+    {
+     "ticker": "GRT",
+     "name": "Growthpoint Properties",
+     "effect": "watch",
+     "why": "Gauteng landlord exposed to municipal services and rates"
+    },
+    {
+     "ticker": "NED",
+     "name": "Nedbank",
+     "effect": "watch",
+     "why": "Public-sector and property lending exposure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BusinessTech",
+     "url": "https://businesstech.co.za/news/government/888029/mashaba-coming-after-ratepayers-for-money-to-fix-joburg/"
+    },
+    {
+     "name": "Rio Times",
+     "url": "https://www.riotimesonline.com/africa-intelligence-brief-tuesday-december-8-2026/"
+    }
+   ]
+  },
+  {
+   "id": "reinet-buyback-dec-2026",
+   "title": "Reinet completes a R3.6bn buyback as net asset value slips 3.5%",
+   "category": "Companies",
+   "published": "2026-12-08",
+   "summary": "Reinet bought back 8 million shares for about EUR190m, roughly R3.6bn, in its seventh programme, which ended on 4 December, holding them as treasury shares. Net asset value fell to EUR6.4bn at end-September from EUR6.6bn in March, mainly because of buybacks, the dividend and a buyback liability rather than investment losses. NAV per share was EUR36.26, little changed from March.",
+   "impact": {
+    "direction": "neutral",
+    "magnitude": 1,
+    "horizon": "weeks",
+    "text": "Steady buybacks help narrow Reinet's discount to NAV, with the underlying value broadly flat."
+   },
+   "stocks": [
+    {
+     "ticker": "RNI",
+     "name": "Reinet Investments",
+     "effect": "watch",
+     "why": "Buybacks support the share against NAV"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Day",
+     "url": "https://www.businessday.co.za/companies/company-strategy/2026-12-08-reinet-spends-r35bn-buying-back-shares/"
+    }
+   ]
+  },
+  {
+   "id": "bat-trading-update-dec-2026",
+   "title": "BAT plans a GBP1.5bn buyback in 2027 and holds to the lower end of 2026 revenue guidance",
+   "category": "Companies",
+   "published": "2026-12-08",
+   "summary": "British American Tobacco said it will buy back GBP1.5bn of shares in 2027 alongside a progressive dividend. It expects 2026 revenue growth at the lower end of its 3% to 5% range and adjusted diluted EPS growth in the middle of its 5% to 8% range, with new-category revenue growing in the mid-teens. It cited a 60 bp recovery in US volume share since January.",
+   "impact": {
+    "direction": "positive",
+    "magnitude": 1,
+    "horizon": "weeks",
+    "text": "Steady capital returns support one of the JSE's largest rand-hedge shares, though growth sits at the low end of guidance."
+   },
+   "stocks": [
+    {
+     "ticker": "BTI",
+     "name": "British American Tobacco",
+     "effect": "up",
+     "why": "GBP1.5bn buyback supports shareholder returns"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Day",
+     "url": "https://www.businessday.co.za/companies/earnings/2026-12-08-bat-to-buy-back-15bn-of-shares-in-2027/"
+    }
+   ]
+  },
+  {
+   "id": "agbiz-confidence-q4-2026",
+   "title": "Farm business confidence drops 13 points to 40 on El Nino fears, input costs and port delays",
+   "category": "Agriculture",
+   "published": "2026-12-08",
+   "summary": "The Agbiz/IDC agribusiness confidence index fell to 40 in the fourth quarter from 53, its first decline after an eight-point rise in the third quarter. Respondents cited fears of an El Nino drought, higher fertiliser and fuel costs and worries about municipal dysfunction after the November local elections. The capital investment subindex fell 17 points to 46, and the export volumes subindex plunged 38 points to 20, which Agbiz partly attributes to Durban port backlogs. Grain was the only segment where turnover sentiment improved.",
+   "impact": {
+    "direction": "negative",
+    "magnitude": 2,
+    "horizon": "months",
+    "text": "Weaker farm investment and export expectations point to softer demand for inputs and equipment, and a drought would push up food inflation and complicate rate cuts next year."
+   },
+   "stocks": [
+    {
+     "ticker": "OMN",
+     "name": "Omnia",
+     "effect": "watch",
+     "why": "Fertiliser demand depends on farmer spending and rains"
+    },
+    {
+     "ticker": "KAL",
+     "name": "KAL Group",
+     "effect": "watch",
+     "why": "Agri retail sales track farm confidence"
+    },
+    {
+     "ticker": "AFE",
+     "name": "AECI",
+     "effect": "watch",
+     "why": "Agricultural chemicals exposed to farm spending"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Day",
+     "url": "https://www.businessday.co.za/economy/2026-12-08-el-nino-fears-fuel-and-fertiliser-costs-knock-farm-business-confidence/"
+    }
+   ]
+  },
+  {
+   "id": "steinhoff-cfo-fsca-fine-dec-2026",
+   "title": "FSCA fines former Steinhoff CFO R290.6m over falsified financial statements",
+   "category": "Companies",
+   "published": "2026-12-07",
+   "summary": "The Financial Sector Conduct Authority fined former Steinhoff finance chief Andries La Grange R290.6m, finding that the group's 2015, 2016 and first-half 2017 statements were materially false or misleading. A central item was a fabricated EUR23.5m invoice processed in late 2016. La Grange was earlier fined and banned from directorships by the JSE and pleaded guilty to fraud in 2024.",
+   "impact": {
+    "direction": "neutral",
+    "magnitude": 1,
+    "horizon": "months",
+    "text": "The penalty has no direct listed-share effect but signals tougher personal accountability for executives, which supports investor confidence in JSE governance."
+   },
+   "stocks": [],
+   "sources": [
+    {
+     "name": "BusinessTech",
+     "url": "https://businesstech.co.za/news/finance/888014/former-top-jse-listed-cfo-fined-r290-6-million-for-fabricating-invoices-and-falsifying-company-results/"
+    }
+   ]
+  },
+  {
+   "id": "eskom-load-reduction-dec-2026",
+   "title": "Eskom says load reduction has fallen 94% and it now has surplus capacity",
+   "category": "Energy",
+   "published": "2026-12-06",
+   "summary": "Eskom said load reduction has dropped 94% nationally, with seven of nine provinces no longer affected and over a million customers back on normal supply; the remainder in Gauteng and KwaZulu-Natal is blamed on illegal connections and meter tampering. It estimates surplus capacity of up to five gigawatts over the next few years, with the energy availability factor up 12.44 percentage points and unplanned outages down sharply.",
+   "impact": {
+    "direction": "positive",
+    "magnitude": 2,
+    "horizon": "months",
+    "text": "Reliable power lowers diesel and backup costs for retailers, miners and manufacturers and supports the growth outlook behind recent rating upgrades."
+   },
+   "stocks": [
+    {
+     "ticker": "SHP",
+     "name": "Shoprite",
+     "effect": "up",
+     "why": "Lower diesel generator spend"
+    },
+    {
+     "ticker": "PIK",
+     "name": "Pick n Pay",
+     "effect": "up",
+     "why": "Less backup-power cost in stores"
+    },
+    {
+     "ticker": "ARI",
+     "name": "African Rainbow Minerals",
+     "effect": "watch",
+     "why": "Smelting and mining need stable supply"
+    }
+   ],
+   "sources": [
+    {
+     "name": "EWN",
+     "url": "https://www.ewn.co.za/2026/12/06/eskom-says-load-reduction-dropped-94-across-the-country"
+    }
+   ]
+  },
+  {
+   "id": "sandton-city-sale-dec-2026",
+   "title": "Liberty sells Sandton City and two other assets to GEPF-owned Pareto for R14.3bn",
+   "category": "Property",
+   "published": "2026-12-03",
+   "summary": "Standard Bank's Liberty Group agreed to sell Sandton City and Nelson Mandela Square, the Sandton Sun Hotel and Liberty Promenade in Cape Town to Pareto, owned by the Government Employees Pension Fund, for about R14.34bn in cash. A put-and-call option covers another property valued at about R7.46bn. Standard Bank says direct property is capital intensive; completion is expected before 30 June 2027, subject to approvals.",
+   "impact": {
+    "direction": "positive",
+    "magnitude": 1,
+    "horizon": "months",
+    "text": "A cash sale at this scale supports prime mall valuations and frees capital at Standard Bank's insurance arm."
+   },
+   "stocks": [
+    {
+     "ticker": "SBK",
+     "name": "Standard Bank",
+     "effect": "up",
+     "why": "Releases capital tied up in direct property"
+    },
+    {
+     "ticker": "HYP",
+     "name": "Hyprop",
+     "effect": "watch",
+     "why": "Deal pricing is a benchmark for prime malls"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BusinessTech",
+     "url": "https://businesstech.co.za/news/?p=887389"
+    }
+   ]
+  },
+  {
+   "id": "growthpoint-eden-crossing-dec-2026",
+   "title": "Growthpoint spends R90m turning vacant offices into retail space at Eden Crossing",
+   "category": "Property",
+   "published": "2026-12-08",
+   "summary": "Growthpoint is converting two empty office blocks at Eden Crossing in Edenvale into 6,281 square metres of retail warehouse space, lifting the centre's lettable area by about 39%. Completion is set for October next year. The project follows a R263m Paarl Mall redevelopment, and Growthpoint shares were down 0.7% at R15.28 on Tuesday afternoon as long-serving CEO Norbert Sasse prepares to step down.",
+   "impact": {
+    "direction": "neutral",
+    "magnitude": 1,
+    "horizon": "months",
+    "text": "Converting vacant offices shows landlords recycling weak office space into retail, which modestly supports income but highlights the office glut."
+   },
+   "stocks": [
+    {
+     "ticker": "GRT",
+     "name": "Growthpoint Properties",
+     "effect": "watch",
+     "why": "Office-to-retail conversions and CEO transition"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Day",
+     "url": "https://www.businessday.co.za/companies/2026-12-08-growthpoint-spends-r90m-to-convert-vacant-offices-to-retail/"
+    },
+    {
+     "name": "Business Day",
+     "url": "https://www.businessday.co.za/companies/2026-12-08-feature-norbert-sasse-on-his-final-voyage-at-helm-of-growthpoint/"
+    }
+   ]
+  },
+  {
+   "id": "fuel-jan-2027-forecast",
+   "title": "Early data point to petrol falling by about R2.22 a litre in January even as the full fuel levy returns",
+   "category": "Energy",
+   "published": "2026-12-04",
+   "summary": "Central Energy Fund data from the first week of the review period show over-recoveries of about R3.22 a litre on petrol 95 and R2.81 to R3.23 on diesel. After the last R1.00 of temporary petrol levy relief and R1.50 for diesel fall away in January, inland petrol 95 would drop from R26.72 to about R24.50 and wholesale diesel by R1.31 to R1.73. The figures are early and depend on oil prices and the rand holding through the month; the official adjustment takes effect on 6 January. Brent's slide below $90 this week, if sustained, would support the over-recovery.",
+   "impact": {
+    "direction": "positive",
+    "magnitude": 2,
+    "horizon": "weeks to months",
+    "text": "A second large cut in a row would ease transport costs and inflation pressure, supporting the case for the SARB to hold rates in January."
+   },
+   "stocks": [
+    {
+     "ticker": "SOL",
+     "name": "Sasol",
+     "effect": "watch",
+     "why": "Lower fuel prices reflect weaker oil, trimming fuel margins"
+    },
+    {
+     "ticker": "SHP",
+     "name": "Shoprite",
+     "effect": "up",
+     "why": "Lower fuel costs free up shoppers' spending"
+    },
+    {
+     "ticker": "SPP",
+     "name": "The SPAR Group",
+     "effect": "watch",
+     "why": "Distribution costs ease with cheaper diesel"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BusinessTech",
+     "url": "https://businesstech.co.za/news/?p=887699"
+    },
+    {
+     "name": "CAR magazine",
+     "url": "https://www.carmag.co.za/news/industry-news/january-2027-petrol-diesel-price-cuts-sa/"
+    },
+    {
+     "name": "The Fifth Skill",
+     "url": "https://thefifthskill.com/oil-price-today-december-8-brent-crude-dips-below-90-down-for-4th-day-as-supply-outweighs-attacks-analyst-decode-trajectory/"
+    }
+   ]
+  }
+ ],
+ "outlook": [
+  {
+   "id": "c-fuel-dec",
+   "made": "2026-12-01",
+   "due": "2026-12-02",
+   "call": "Inland petrol 95 falls by at least R2.50 a litre on 2 December",
+   "probability": 80,
+   "rationale": "Late-November CEF data imply a cut of about R3.18 to R3.57 after the levy relief shrinks. The cut would have to roughly halve in the official numbers to miss.",
+   "status": "hit",
+   "result": "Petrol 93 and 95 fell by R3.52 a litre from 2 December, per the official fuel price statement on gov.za."
+  },
+  {
+   "id": "c-gdp-q3",
+   "made": "2026-12-01",
+   "due": "2026-12-08",
+   "call": "Q3 2026 GDP grows by 0.3% or less quarter on quarter",
+   "probability": 65,
+   "rationale": "Mining output slumped 12.7% year on year in August, manufacturing was squeezed by fuel costs and credit growth is slowing. Agriculture and services are the upside risks.",
+   "status": "miss",
+   "result": "Stats SA reported Q3 GDP growth of 0.4% quarter on quarter on 1 December, above the 0.3% threshold (The National)."
+  },
+  {
+   "id": "c-zar-dec",
+   "made": "2026-12-01",
+   "due": "2026-12-31",
+   "call": "USD/ZAR closes 2026 below R17.50",
+   "probability": 60,
+   "rationale": "Investment-grade local debt should draw bond inflows and the trade account is in surplus. A stronger dollar or an oil spike are the main risks; the rand was at R17.31 on 1 December.",
+   "status": "open",
+   "result": ""
+  },
+  {
+   "id": "c-r2035-dec",
+   "made": "2026-12-01",
+   "due": "2026-12-31",
+   "call": "R2035 bond yield is below 8.50% at year-end",
+   "probability": 55,
+   "rationale": "The yield fell 4 bp to 8.575% after the upgrade. Another 8 bp needs follow-through buying and a benign November CPI print.",
+   "status": "open",
+   "result": ""
+  },
+  {
+   "id": "c-sarb-jan",
+   "made": "2026-12-01",
+   "due": "2027-01-28",
+   "call": "SARB keeps the repo rate at 7.25% on 28 January",
+   "probability": 60,
+   "rationale": "A large petrol cut and the upgrade lower near-term inflation risk, but three of seven members already wanted a hike in November.",
+   "status": "open",
+   "result": ""
+  },
+  {
+   "id": "c-cpi-nov",
+   "made": "2026-12-03",
+   "due": "2026-12-18",
+   "call": "November 2026 headline CPI is 5.2% or lower",
+   "probability": 60,
+   "rationale": "Temporary fuel levy relief took effect in November, which should restrain transport costs after October's 5.2%. A weaker rand and food prices are the upside risks.",
+   "status": "open",
+   "result": ""
+  },
+  {
+   "id": "c-pmi-dec",
+   "made": "2026-12-03",
+   "due": "2027-01-05",
+   "call": "The Absa manufacturing PMI for December is below 50",
+   "probability": 70,
+   "rationale": "November fell to 46.6 with new orders at 38.2, and expectations were only just above neutral. Transnet expects the Durban backlog to last into January.",
+   "status": "open",
+   "result": ""
+  },
+  {
+   "id": "c-gfi-nst",
+   "made": "2026-12-03",
+   "due": "2027-01-31",
+   "call": "Northern Star agrees to give Gold Fields due diligence access on its revised offer by 31 January 2027",
+   "probability": 50,
+   "rationale": "The revised offer is a 10.8% premium and Elliott favours engagement, but the board rejected the first approach and some shareholders want it rejected again.",
+   "status": "miss",
+   "result": "Northern Star's board refused due diligence access on 8 December and Gold Fields withdrew the revised offer the same day (Mining.com.au)."
+  },
+  {
+   "id": "c-petrol-jan",
+   "made": "2026-12-04",
+   "due": "2027-01-06",
+   "call": "Inland petrol 95 price rises on 6 January 2027",
+   "probability": 65,
+   "rationale": "The return of the full fuel levy adds R1 a litre on its own. Brent near $93 is below the levels behind December's cut, so a large oil-driven over-recovery could still offset it.",
+   "status": "open",
+   "result": ""
+  },
+  {
+   "id": "c-retail-oct",
+   "made": "2026-12-08",
+   "due": "2026-12-09",
+   "call": "Stats SA October retail sales grow 2.0% or more year on year",
+   "probability": 60,
+   "rationale": "Forecasts sit near 2.3% after September's 2.4%, helped by fuel levy relief and steady real incomes. Weak confidence and port disruptions to stock are the downside risks.",
+   "status": "open",
+   "result": ""
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-09",
+   "event": "Stats SA October retail sales; US Federal Reserve rate decision",
+   "why": "Forecasts put retail sales growth near 2.3% after September's 2.4%; markets price about a 95% chance of a 25 bp Fed hike, decision at about 21:00 SAST"
+  },
+  {
+   "date": "2026-12-10",
+   "event": "Stats SA October mining and manufacturing output; FNB/BER consumer confidence, Q4; US November CPI",
+   "why": "Nedbank expects mining down about 6% and manufacturing about 3% year on year; consumer confidence was -13 in Q3"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "Fitch sovereign rating update (likely after hours); Origin Enterprises lists on the JSE",
+   "why": "Fitch upgraded South Africa in June and S&P upgraded on 27 November; Origin's listing is valued at about R3.1bn"
+  },
+  {
+   "date": "2026-12-15",
+   "event": "Stats SA November CPI; SARB Quarterly Bulletin",
+   "why": "Inflation test for the January rate decision"
+  },
+  {
+   "date": "2027-01-01",
+   "event": "South Africa's AGOA eligibility ends",
+   "why": "Exports to the US lose duty-free access, a headwind for autos, citrus and wine"
+  },
+  {
+   "date": "2027-01-06",
+   "event": "January fuel price adjustment; full fuel levy returns",
+   "why": "Early CEF data point to a cut of about R2.22 a litre for inland petrol 95 after the levy's return"
+  },
+  {
+   "date": "2027-01-20",
+   "event": "Stats SA December CPI",
+   "why": "Last inflation print before the MPC"
+  },
+  {
+   "date": "2027-01-28",
+   "event": "SARB MPC decision",
+   "why": "Hold or hike after a 4-3 split in November"
+  }
+ ]
+}

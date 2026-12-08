@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-nLfgkOuXfCcrLnzrzRVfe+Te4j+T7woS3NEyZdggDOQ='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rand Wire</title>
+<meta name="claude:search" content="A South African financial news page laid out like a newspaper front page. Readers scan a price strip, a market mood score, a sector tilt chart and summarised stories tagged with affected JSE shares, plus dated market predictions with a public scorecard. Also known as a news aggregator, market brief or JSE morning note.">
+<meta name="description" content="South African news, what it means for the JSE, and dated market calls with a public scorecard. Updated automatically.">
+<style>
+@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/inter-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Source Serif 4";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/source-serif-4-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Source Serif 4";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/source-serif-4-latin-700-normal.woff2) format("woff2")}
+/* VOICE work: a financial desk's morning page, dense and exact
+   IDEA the front page of a market newspaper: masthead, price strip, lead, then the stories
+   PICTURE a diverging bar chart of where today's news pushes each JSE sector
+   COLOUR white ground, ink, red masthead tab, slate panels; green up, red down
+   TYPE Source Serif 4 headlines + Inter text
+   LAYOUT laptop: lead left, sector chart right, stories in two columns; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#e9eef1);--mut:light-dark(#4b5560,#a7b4bc);--rule:light-dark(#d5dde2,#2a3a43);--pale:light-dark(#e3ecf0,#182630);--red:light-dark(#e3120b,#ff5a4f);--slate:light-dark(#2e6f8e,#7fb6d1);--up:light-dark(#0b7a43,#4cc98a);--dn:light-dark(#c4161c,#ff6f6a);--card:light-dark(#ffffff,#132027)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--slate)}
+.band{padding-block:clamp(22px,3.2vw,48px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.serif{font-family:"Source Serif 4",Georgia,serif}
+.mast{border-bottom:3px solid var(--ink);padding-top:14px;padding-bottom:10px}
+.mast .wrap{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 22px;justify-content:space-between}
+.logo{display:inline-block;background:var(--red);color:#fff;font:700 30px/1 "Source Serif 4",Georgia,serif;padding:10px 14px 8px;letter-spacing:-.01em}
+.ed{color:var(--mut);font-size:14px}
+.ed b{color:var(--ink);font-weight:600}
+.stale{display:none;background:var(--red);color:#fff;padding:8px 16px;font-size:14px;text-align:center}
+.tick{border-bottom:1px solid var(--rule);padding-block:0}
+.tick .wrap{display:flex;overflow-x:auto;scrollbar-width:thin}
+.tk{flex:none;padding:10px 18px 10px 0;margin-right:18px;border-right:1px solid var(--rule)}
+.tk:last-child{border-right:0}
+.tk small{display:block;font-size:13px;color:var(--mut)}
+.tk strong{font-size:17px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tk span{font-size:13px;margin-left:6px;white-space:nowrap}
+.up{color:var(--up)}.dn{color:var(--dn)}.fl{color:var(--mut)}
+.first .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+h1{font:700 clamp(30px,4vw,46px)/1.08 "Source Serif 4",Georgia,serif;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+.dek{font-size:17px;color:var(--mut);margin:0 0 22px;max-width:62ch}
+.mood{background:var(--pale);padding:16px 18px}
+.mood h3{margin:0;font-size:14px;font-weight:600}
+.mrow{display:flex;align-items:baseline;gap:12px;margin:4px 0 10px}
+.mrow strong{font:700 40px/1 "Source Serif 4",Georgia,serif}
+.mrow span{font-weight:600}
+.mtrack{position:relative;height:10px;background:linear-gradient(90deg,var(--dn),#c9a227 50%,var(--up));border-radius:5px}
+.mpin{position:absolute;top:-5px;width:4px;height:20px;background:var(--ink);border-radius:2px;transform:translateX(-50%)}
+.mlab{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);margin-top:4px}
+.mood p{margin:10px 0 0;font-size:15px}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+.figs div{border-top:2px solid var(--ink);padding-top:6px}
+.figs strong{display:block;font:700 28px/1.1 "Source Serif 4",Georgia,serif}
+.figs small{font-size:13px;color:var(--mut)}
+.chart h2,.sec h2{font:700 clamp(22px,2.4vw,28px)/1.15 "Source Serif 4",Georgia,serif;margin:0 0 4px;letter-spacing:-.01em}
+.sub{color:var(--mut);font-size:14px;margin:0 0 14px}
+.srow{display:grid;grid-template-columns:9.5em minmax(0,1fr) 2.4em;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--rule);cursor:default}
+.srow .nm{font-size:15px;font-weight:600}
+.trk{position:relative;height:22px;background:linear-gradient(var(--rule),var(--rule)) center/1px 100% no-repeat}
+.bar{position:absolute;top:3px;height:16px}
+.bar.p{left:50%;background:var(--up)}.bar.n{right:50%;background:var(--dn)}.bar.z{left:calc(50% - 3px);width:6px;background:var(--mut)}
+.srow .v{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.srow .why{grid-column:1/-1;font-size:13px;color:var(--mut);margin-top:-2px}
+.axis{display:grid;grid-template-columns:9.5em minmax(0,1fr) 2.4em;gap:10px;font-size:13px;color:var(--mut);margin-top:6px}
+.axis div{display:flex;justify-content:space-between}
+.sec{border-top:1px solid var(--rule)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 18px}
+.chip{font:500 14px Inter,sans-serif;min-height:40px;padding:8px 14px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer;border-radius:20px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--slate);outline-offset:2px}
+#q{font:16px Inter,sans-serif;min-height:44px;padding:8px 12px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);flex:1 1 220px;max-width:340px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}
+.st{border-top:2px solid var(--ink);padding:14px 0 22px}
+.meta{font-size:13px;color:var(--mut);display:flex;gap:10px;flex-wrap:wrap}
+.meta b{color:var(--red);font-weight:600}
+.st h3{font:600 21px/1.25 "Source Serif 4",Georgia,serif;margin:6px 0 8px}
+.st p{margin:0 0 12px}
+.imp{background:var(--pale);padding:12px 14px;font-size:15px;margin-bottom:12px}
+.imp header{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:4px;font-size:13px}
+.tag{font-weight:700;font-size:13px;padding:2px 8px;color:#fff;border-radius:3px}
+.tag.positive{background:var(--up)}.tag.negative{background:var(--dn)}.tag.mixed,.tag.neutral{background:var(--slate)}
+:root .tag{color:var(--bg)}
+.dots{letter-spacing:2px;color:var(--ink)}
+.stk{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.tkr{font-size:13px;border:1px solid var(--rule);padding:3px 8px;border-radius:3px;white-space:nowrap}
+.tkr b{font-weight:700}
+.src{font-size:13px;color:var(--mut)}
+.src a{margin-right:10px}
+.empty{color:var(--mut);padding:20px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--mut);font-weight:600;border-bottom:2px solid var(--ink);padding:8px 8px 6px 0}
+td{border-bottom:1px solid var(--rule);padding:9px 8px 9px 0;vertical-align:top}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.two{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.call{border-top:1px solid var(--rule);padding:14px 0}
+.call h4{margin:0 0 6px;font-size:17px;font-weight:600}
+.pbar{display:grid;grid-template-columns:minmax(0,1fr) 3.2em;gap:10px;align-items:center}
+.pt{height:10px;background:var(--pale)}
+.pt i{display:block;height:100%;background:var(--slate)}
+.pbar b{text-align:right;font-variant-numeric:tabular-nums}
+.call p{margin:6px 0 0;font-size:14px;color:var(--mut)}
+.badge{font-size:13px;font-weight:600;padding:1px 7px;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.score{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.score div{background:var(--pale);padding:12px}
+.score strong{display:block;font:700 30px/1 "Source Serif 4",Georgia,serif}
+.score small{font-size:13px;color:var(--mut)}
+.cal-h{font:700 22px/1.15 "Source Serif 4",Georgia,serif;margin:28px 0 4px}
+.cal{list-style:none;margin:0;padding:0}
+.cal li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.cal time{font:700 18px/1.2 "Source Serif 4",Georgia,serif;white-space:nowrap}
+.cal small{display:block;color:var(--mut);font-size:13px}
+.foot{background:var(--pale);font-size:14px;color:var(--mut)}
+.foot h2{font:700 20px "Source Serif 4",Georgia,serif;color:var(--ink);margin:0 0 8px}
+.foot .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.foot p{margin:0 0 8px}
+.scroll{overflow-x:auto}
+@media(max-width:900px){.first .wrap,.two{grid-template-columns:minmax(0,1fr)}.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.srow,.axis{grid-template-columns:7.6em minmax(0,1fr) 2.2em}.srow .nm{font-size:14px}.figs strong{font-size:24px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mut);text-align:left}.logo{font-size:26px}}
+@media(prefers-reduced-motion:no-preference){.bar,.pt i,.mpin{transition:width .5s ease,left .5s ease}}
+</style>
+</head>
+<body>
+<div class="stale" id="stale">This edition is more than a day old. The automatic update may have paused.</div>
+<header class="band mast"><div class="wrap">
+  <div><span class="logo">Rand Wire</span></div>
+  <div class="ed" id="ed">South African news, priced for the JSE. Loading the latest edition…</div>
+</div></header>
+<nav class="band tick" aria-label="Market prices"><div class="wrap" id="tick"></div></nav>
+
+<main>
+<section class="band first"><div class="wrap">
+  <div>
+    <h1 id="lead">Loading today's edition</h1>
+    <p class="dek" id="dek"></p>
+    <div class="mood" id="mood"></div>
+    <div class="figs" id="figs"></div>
+    <h2 class="cal-h">Coming up</h2>
+    <ul class="cal" id="cal"></ul>
+  </div>
+  <div class="chart">
+    <h2>Where today's news pushes the JSE</h2>
+    <p class="sub">Net effect of this edition's stories by sector, from −3 (strong headwind) to +3 (strong tailwind), over the next one to three months.</p>
+    <div id="sectors"></div>
+    <div class="axis"><span></span><div><span>Headwind</span><span>Tailwind</span></div><span></span></div>
+  </div>
+</div></section>
+
+<section class="band sec" id="stories"><div class="wrap">
+  <h2>The stories and what they mean</h2>
+  <p class="sub">Each story is summarised, rated for market impact and tagged with the JSE shares most exposed.</p>
+  <div class="tools" id="tools"><input id="q" type="search" placeholder="Search stories or tickers" aria-label="Search stories or tickers"></div>
+  <div class="grid" id="list"></div>
+</div></section>
+
+<section class="band sec" id="stocks"><div class="wrap">
+  <h2>Shares in the news</h2>
+  <p class="sub">Every JSE share flagged in this edition, with the net signal across stories. ▲ tailwind, ▼ headwind, ● watch.</p>
+  <div class="scroll"><table class="stack" id="stk"></table></div>
+</div></section>
+
+<section class="band sec" id="outlook"><div class="wrap two">
+  <div>
+    <h2>Outlook: dated calls</h2>
+    <p class="sub">Specific, checkable predictions with a probability and a due date. Each is marked right or wrong once the date passes.</p>
+    <div id="calls"></div>
+  </div>
+  <div>
+    <h2>Scorecard</h2>
+    <p class="sub">Every resolved call stays on the record.</p>
+    <div class="score" id="score"></div>
+    <div id="resolved"></div>
+  </div>
+</div></section>
+</main>
+
+<footer class="band foot"><div class="wrap">
+  <div><h2>How Rand Wire works</h2><p>An AI analyst reads South African news sources twice a day, writes the summaries, rates each story's likely market effect and updates the calls. No person edits it before it goes live, so treat it as a starting point and read the linked sources.</p></div>
+  <div><h2>Not financial advice</h2><p>Rand Wire is general commentary, not advice on any individual's investments, and is not produced by an authorised financial services provider. Probabilities are judgement, not certainty. Prices quoted may be delayed.</p></div>
+  <div><h2>Sources</h2><p>Stories link to the original reporting from outlets including Business Day, Daily Maverick, News24, BusinessTech, Moneyweb, EWN, Engineering News, SAnews and official releases from Stats SA, the SARB and National Treasury.</p><p id="upd"></p></div>
+</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(String(u||''))?esc(u):'#';
+const TZ={timeZone:'Africa/Johannesburg'};
+const fdate=(d,o)=>{const t=new Date(d.length===10?d+'T12:00:00+02:00':d);return isNaN(t)?esc(d):t.toLocaleDateString('en-ZA',{...TZ,...o})};
+const ftime=d=>{const t=new Date(d);return isNaN(t)?'':t.toLocaleString('en-ZA',{...TZ,weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})};
+const arrow={up:'▲',down:'▼',watch:'●'};
+const cls={up:'up',down:'dn',watch:'fl'};
+let data=null,cat='All',q='';
+
+function head(d){
+  const e=d.edition||{};
+  $('ed').innerHTML=`<b>${esc(e.label||'Latest edition')}</b> · updated ${esc(ftime(e.issued))} SAST${e.next?` · next update ${esc(ftime(e.next))}`:''}`;
+  $('upd').textContent='This edition: '+ftime(e.issued)+' SAST.';
+  const age=(Date.now()-new Date(e.issued))/36e5;
+  if(age>36)$('stale').style.display='block';
+  $('lead').textContent=d.lead?.title||'';
+  $('dek').textContent=d.lead?.dek||'';
+  document.title='Rand Wire';
+  $('tick').innerHTML=(d.market||[]).map(m=>{const c=m.dir==='up'?'up':m.dir==='down'?'dn':'fl';return `<div class="tk"><small>${esc(m.name)}</small><strong>${esc(m.value)}</strong>${m.change?`<span class="${c}">${esc(m.change)}</span>`:''}</div>`}).join('');
+  const md=d.mood||{};const sc=Math.max(0,Math.min(100,+md.score||50));
+  $('mood').innerHTML=`<h3>SA market mood</h3><div class="mrow"><strong>${sc}</strong><span>${esc(md.label)}</span></div><div class="mtrack" role="img" aria-label="Mood ${sc} out of 100"><i class="mpin" style="left:${sc}%"></i></div><div class="mlab"><span>Risk-off</span><span>Neutral</span><span>Risk-on</span></div><p>${esc(md.why)}</p>`;
+  const st=d.stories||[];const tick=new Set(st.flatMap(s=>(s.stocks||[]).map(k=>k.ticker)));
+  const open=(d.outlook||[]).filter(c=>c.status==='open').length;
+  $('figs').innerHTML=`<div><strong>${st.length}</strong><small>stories analysed</small></div><div><strong>${tick.size}</strong><small>JSE shares flagged</small></div><div><strong>${open}</strong><small>open calls</small></div>`;
+}
+
+function sectors(d){
+  const s=[...(d.sectors||[])].sort((a,b)=>b.tilt-a.tilt);
+  $('sectors').innerHTML=s.map(x=>{const t=Math.max(-3,Math.min(3,+x.tilt||0));const w=Math.abs(t)/3*50;const k=t>0?'p':t<0?'n':'z';
+    return `<div class="srow" title="${esc(x.why)}"><span class="nm">${esc(x.name)}</span><div class="trk"><i class="bar ${k}" style="${k==='z'?'':`width:${w}%`}"></i></div><span class="v ${t>0?'up':t<0?'dn':'fl'}">${t>0?'+':''}${t}</span><span class="why">${esc(x.why)}</span></div>`}).join('');
+}
+
+function tools(d){
+  const cats=['All',...new Set((d.stories||[]).map(s=>s.category))];
+  const box=$('tools');
+  box.insertAdjacentHTML('afterbegin',cats.map(c=>`<button class="chip" type="button" data-c="${esc(c)}" aria-pressed="${c==='All'}">${esc(c)}</button>`).join(''));
+  box.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cat=b.dataset.c;box.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));list()});
+  $('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();list()});
+}
+
+function list(){
+  const st=(data.stories||[]).filter(s=>(cat==='All'||s.category===cat)&&(!q||JSON.stringify([s.title,s.summary,s.stocks,s.category]).toLowerCase().includes(q)));
+  $('list').innerHTML=st.length?st.map(s=>{const im=s.impact||{};const m=Math.max(1,Math.min(3,+im.magnitude||1));
+    return `<article class="st"><div class="meta"><b>${esc(s.category)}</b><span>${esc(fdate(s.published,{day:'numeric',month:'short',year:'numeric'}))}</span></div>
+    <h3>${esc(s.title)}</h3><p>${esc(s.summary)}</p>
+    <div class="imp"><header><span class="tag ${esc(im.direction)}">${esc((im.direction||'neutral').replace(/^./,c=>c.toUpperCase()))} for markets</span><span>Strength <span class="dots" aria-label="${m} of 3">${'■'.repeat(m)}${'□'.repeat(3-m)}</span></span><span>Horizon: ${esc(im.horizon)}</span></header>${esc(im.text)}</div>
+    ${(s.stocks||[]).length?`<div class="stk">${s.stocks.map(k=>`<span class="tkr" title="${esc(k.why)}"><span class="${cls[k.effect]||'fl'}">${arrow[k.effect]||'●'}</span> <b>${esc(k.ticker)}</b> ${esc(k.name)}</span>`).join('')}</div>`:''}
+    <div class="src">Read: ${(s.sources||[]).map(x=>`<a href="${safeUrl(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.name)}</a>`).join('')}</div></article>`}).join(''):'<p class="empty">No stories match that filter.</p>';
+}
+
+function stocks(d){
+  const m=new Map();
+  for(const s of d.stories||[])for(const k of s.stocks||[]){const r=m.get(k.ticker)||{t:k.ticker,n:k.name,u:0,d:0,w:0,why:[]};r[k.effect==='up'?'u':k.effect==='down'?'d':'w']++;r.why.push(k.why);m.set(k.ticker,r)}
+  const rows=[...m.values()].map(r=>({...r,net:r.u-r.d})).sort((a,b)=>b.net-a.net||(b.u+b.d+b.w)-(a.u+a.d+a.w));
+  const sig=r=>r.net>0?['up','▲ Tailwind']:r.net<0?['dn','▼ Headwind']:['fl','● Watch'];
+  $('stk').innerHTML=`<thead><tr><th>Ticker</th><th>Company</th><th>Signal</th><th class="n">Stories</th><th>Main reason</th></tr></thead><tbody>${rows.map(r=>{const[c,l]=sig(r);return `<tr><td data-l="Ticker"><b>${esc(r.t)}</b></td><td data-l="Company">${esc(r.n)}</td><td data-l="Signal" class="${c}" style="white-space:nowrap">${l}</td><td data-l="Stories" class="n">${r.u+r.d+r.w}</td><td data-l="Main reason">${esc(r.why[0])}</td></tr>`}).join('')}</tbody>`;
+}
+
+function outlook(d){
+  const all=d.outlook||[];const open=all.filter(c=>c.status==='open').sort((a,b)=>a.due.localeCompare(b.due));const done=all.filter(c=>c.status!=='open').sort((a,b)=>b.due.localeCompare(a.due));
+  $('calls').innerHTML=open.length?open.map(c=>`<div class="call"><h4>${esc(c.call)}</h4><div class="pbar"><div class="pt"><i style="width:${Math.max(0,Math.min(100,+c.probability))}%"></i></div><b>${esc(c.probability)}%</b></div><p>Due ${esc(fdate(c.due,{day:'numeric',month:'short',year:'numeric'}))} · made ${esc(fdate(c.made,{day:'numeric',month:'short'}))}. ${esc(c.rationale)}</p></div>`).join(''):'<p class="empty">No open calls.</p>';
+  const hit=done.filter(c=>c.status==='hit').length,miss=done.filter(c=>c.status==='miss').length;
+  const rate=hit+miss?Math.round(hit/(hit+miss)*100)+'%':'–';
+  const brier=hit+miss?(done.filter(c=>c.status!=='void').reduce((s,c)=>s+((c.probability/100)-(c.status==='hit'?1:0))**2,0)/(hit+miss)).toFixed(2):'–';
+  $('score').innerHTML=`<div><strong>${hit}/${hit+miss}</strong><small>calls right</small></div><div><strong>${rate}</strong><small>hit rate</small></div><div><strong>${brier}</strong><small>Brier score (lower is better)</small></div>`;
+  $('resolved').innerHTML=done.length?done.slice(0,8).map(c=>`<div class="call"><h4>${esc(c.call)} <span class="badge ${c.status==='hit'?'up':c.status==='miss'?'dn':'fl'}">${c.status==='hit'?'Right':c.status==='miss'?'Wrong':'Void'}</span></h4><p>${esc(c.probability)}% · due ${esc(fdate(c.due,{day:'numeric',month:'short'}))}. ${esc(c.result)}</p></div>`).join(''):'<p class="sub">The first calls fall due on 2 December. Results appear here as each date passes.</p>';
+  const today=new Date().toLocaleDateString('en-CA',TZ);
+  $('cal').innerHTML=(d.calendar||[]).filter(c=>String(c.date)>=today).slice(0,7).map(c=>`<li><time datetime="${esc(c.date)}">${esc(fdate(c.date,{day:'numeric',month:'short'}))}</time><div>${esc(c.event)}<small>${esc(c.why)}</small></div></li>`).join('');
+}
+
+function render(d){data=d;head(d);sectors(d);tools(d);list();stocks(d);outlook(d)}
+
+fetch('data/news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(render).catch(err=>{
+  $('lead').textContent='The latest edition could not be loaded';
+  $('dek').textContent='Please refresh in a minute. ('+err.message+')';
+});
+}
+</script>
+</body>
+</html>
