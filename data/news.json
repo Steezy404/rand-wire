@@ -1,18 +1,18 @@
 {
  "schema": 1,
  "edition": {
-  "issued": "2026-12-09T01:45:00+02:00",
+  "issued": "2026-12-09T06:55:00+02:00",
   "label": "Wednesday morning edition",
   "next": "2026-12-09T19:47:00+02:00"
  },
  "lead": {
-  "title": "Markets hold steady into Fed day as MTN revives its pursuit of Telkom and retail sales data land this afternoon",
-  "dek": "The Top 40 gained 0.4% on Tuesday while the rand held near R17.40 and the 2035 bond yield stayed around 8.6%, with traders pricing about a 95% chance of a 25 bp US rate hike tonight. MTN's renewed interest in Telkom puts competition regulators and the state's 40.5% stake at the centre of the sector's biggest potential deal."
+  "title": "The rand holds near R17.40 and gold steadies as markets brace for a near-certain US rate hike tonight, with October retail sales the local test today",
+  "dek": "Traders price about a 95% chance that the Federal Reserve lifts rates by 25 bp tonight, so the rand, the 2035 bond near 8.6% and gold near $3,756 are treading water. At home, Spar's R2.27bn legal exposure, fresh strain in the Tshwane and Ekurhuleni coalitions and Friday's Fitch review sit alongside better news on Eskom's grid."
  },
  "mood": {
-  "score": 47,
+  "score": 46,
   "label": "Guarded",
-  "why": "A firmer JSE, a steady rand and Brent below $90 offer some support, and Gold Fields' exit from its Northern Star pursuit removes deal risk. A near-certain US hike tonight, AGOA's 1 January expiry and Friday's Fitch review keep investors cautious."
+  "why": "A steady rand, Brent below $90 and a sharp drop in Eskom load reduction offer support. A near-certain US hike tonight, metro coalition instability, AGOA's 1 January expiry and Friday's Fitch review keep investors cautious."
  },
  "market": [
   {
@@ -20,7 +20,7 @@
    "value": "17.40",
    "change": "",
    "dir": "flat",
-   "note": "Reference rate R17.3958, Wednesday 9 Dec 01:58 SAST; Reuters had R17.365 early on Tuesday (EBNewsDaily, CNBC Africa)"
+   "note": "Reference rate R17.3958, Wednesday 9 Dec 01:58 SAST (EBNewsDaily); BusinessTech had R17.41 on Tuesday morning"
   },
   {
    "name": "EUR/ZAR",
@@ -41,14 +41,14 @@
    "value": "102,648",
    "change": "+0.40%",
    "dir": "up",
-   "note": "Tuesday 8 Dec, 17:07 delayed quote (Sharenet)"
+   "note": "Tuesday 8 Dec, 17:07 delayed quote (Sharenet, carried from the previous edition)"
   },
   {
    "name": "JSE All Share",
    "value": "110,493",
    "change": "+0.30%",
    "dir": "up",
-   "note": "Tuesday 8 Dec, 17:07 delayed quote (Sharenet)"
+   "note": "Tuesday 8 Dec, 17:07 delayed quote (Sharenet, carried from the previous edition)"
   },
   {
    "name": "R2035 bond",
@@ -59,24 +59,24 @@
   },
   {
    "name": "Gold",
-   "value": "$3,779",
-   "change": "-0.25%",
-   "dir": "down",
-   "note": "Spot $3,778.53, Tuesday 8 Dec US morning, ahead of the Fed (USAGold)"
+   "value": "$3,756",
+   "change": "",
+   "dir": "flat",
+   "note": "Spot $3,755.69, little changed at 03:20 SAST Wednesday 9 Dec (Business Recorder)"
   },
   {
    "name": "Platinum",
-   "value": "$1,347",
-   "change": "-2.1%",
+   "value": "$1,338",
+   "change": "-0.6%",
    "dir": "down",
-   "note": "Tuesday 8 Dec live quote, time not stated (USAGold)"
+   "note": "Spot $1,337.89 at 03:20 SAST Wednesday 9 Dec (Business Recorder)"
   },
   {
    "name": "Brent oil",
-   "value": "$89.81",
-   "change": "",
+   "value": "$89.56",
+   "change": "-0.37%",
    "dir": "down",
-   "note": "Tuesday 8 Dec, slipped below $90 on supply-glut expectations (FinScans)"
+   "note": "Early Tuesday 8 Dec trade (Analytics Insight); BusinessTech had $89.58 on Tuesday morning"
   },
   {
    "name": "Repo rate",
@@ -95,22 +95,22 @@
   {
    "name": "Banks",
    "tilt": 0,
-   "why": "Rates near their peak and a slow housing recovery help, but weak business confidence and municipal payment strain weigh."
+   "why": "Rates near their peak help, but weak business confidence and cash-strapped Gauteng metros with shaky coalitions weigh."
   },
   {
    "name": "Listed property",
-   "tilt": 1,
-   "why": "Prime mall values look firm and house prices are forecast to rise 3% to 5% next year, though Gauteng metro finances are a risk."
+   "tilt": 0,
+   "why": "Prime mall values look firm, but coalition turmoil in Tshwane and Ekurhuleni and Johannesburg's thin cash buffer raise service-delivery risk."
   },
   {
    "name": "Gold miners",
    "tilt": 2,
-   "why": "Gold near $3,780 supports margins, and Gold Fields' exit from its Northern Star pursuit removes deal risk."
+   "why": "Gold near $3,756 still supports margins, and Gold Fields' exit from its Northern Star pursuit removes deal risk."
   },
   {
    "name": "PGM miners",
    "tilt": 0,
-   "why": "Platinum fell about 2% to near $1,347 and Thursday's mining data will show whether output recovered from Q3 stoppages."
+   "why": "Platinum slipped to about $1,338 and Thursday's mining data will show whether output recovered from Q3 stoppages."
   },
   {
    "name": "Energy & chemicals",
@@ -120,12 +120,12 @@
   {
    "name": "Food & general retail",
    "tilt": -1,
-   "why": "Cheaper fuel would help shoppers, but retail confidence is at 32 and today's October sales data are a near-term test."
+   "why": "Spar's earnings slump and legal claims highlight pressure in groceries, and today's October sales data are a near-term test."
   },
   {
    "name": "Agriculture & food producers",
    "tilt": -1,
-   "why": "Stalled bird flu vaccination, US demands before the AGOA exit, El Nino risk and input costs weigh."
+   "why": "US demands before the AGOA exit, stalled bird flu vaccination and input costs weigh."
   },
   {
    "name": "Telecoms",
@@ -133,12 +133,227 @@
    "why": "MTN's renewed interest in Telkom puts a value on fixed-line assets, though any deal faces a long competition review."
   },
   {
-   "name": "Autos, logistics & manufacturing",
-   "tilt": -2,
-   "why": "Transnet terminals are back up but backlogs persist, AGOA access ends on 1 January and factory activity is contracting."
+   "name": "Utilities & power users",
+   "tilt": 1,
+   "why": "Eskom's load reduction is down 94% and rooftop solar now exceeds Medupi and Kusile combined, easing supply risk for industry."
   }
  ],
  "stories": [
+  {
+   "id": "fed-day-markets-dec9-2026",
+   "title": "Rand, bonds and gold tread water as markets price a 95% chance of a US rate hike tonight",
+   "category": "Markets",
+   "published": "2026-12-09",
+   "summary": "The rand was near R17.40 to the dollar early on Wednesday and the benchmark 2035 bond yield held around 8.6%, while spot gold was little changed near $3,756 an ounce. CME futures imply about a 95% chance that the Federal Reserve raises rates by 25 bp at about 21:00 SAST, with a 5% chance of 50 bp; US November CPI follows on Thursday. Investec's Annabel Bishop expects the rand to stay volatile and to firm if the hike does not happen.",
+   "impact": {
+    "direction": "neutral",
+    "magnitude": 2,
+    "horizon": "days",
+    "text": "A hike in line with pricing should have limited effect, but a 50 bp move or hawkish guidance for January would be a headwind for the rand, bonds and rate-sensitive shares."
+   },
+   "stocks": [
+    {
+     "ticker": "NPN",
+     "name": "Naspers",
+     "effect": "watch",
+     "why": "Large index weight sensitive to global risk appetite"
+    },
+    {
+     "ticker": "FSR",
+     "name": "FirstRand",
+     "effect": "watch",
+     "why": "Rate-sensitive bank tracks bond yields"
+    },
+    {
+     "ticker": "GFI",
+     "name": "Gold Fields",
+     "effect": "watch",
+     "why": "Gold price reacts to US rate path"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Recorder (Reuters)",
+     "url": "https://www.brecorder.com/news/40452763/gold-subdued-as-us-fed-rate-decision-looms"
+    },
+    {
+     "name": "CNBC Africa (Reuters)",
+     "url": "https://www.cnbcafrica.com/2026/south-african-rand-treads-water-as-focus-turns-to-fed-decision"
+    },
+    {
+     "name": "Wisevoter",
+     "url": "https://wisevoter.com/world/za/2026/12/08/rand-weakens-us-rate-hike-expectations"
+    }
+   ]
+  },
+  {
+   "id": "data-week-dec-2026",
+   "title": "October retail sales land today, then mining, factory and confidence data before Friday's Fitch review",
+   "category": "Economy",
+   "published": "2026-12-08",
+   "summary": "Stats SA publishes October retail sales today, with Nedbank forecasting growth of about 2% after September's 2.4% as inflation, fuel costs and borrowing costs limit gains. On Thursday, October mining output is expected to be down about 6% year on year and manufacturing about 3%, alongside the quarterly FNB/BER consumer confidence index, which was -13 in Q3. Fitch is due to update South Africa's rating on Friday after S&P's upgrade on 27 November.",
+   "impact": {
+    "direction": "mixed",
+    "magnitude": 2,
+    "horizon": "days to weeks",
+    "text": "Firm retail and mining numbers would support SA Inc shares and the case for a rate hold, while a Fitch outlook change could move bond yields either way."
+   },
+   "stocks": [
+    {
+     "ticker": "SHP",
+     "name": "Shoprite",
+     "effect": "watch",
+     "why": "Retail sales print sets tone for grocers"
+    },
+    {
+     "ticker": "IMP",
+     "name": "Impala Platinum",
+     "effect": "watch",
+     "why": "Mining data show if PGM output recovered"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BusinessTech",
+     "url": "https://businesstech.co.za/news/5-things/887913/name-change-for-iconic-landmark-after-113-years-in-south-africa-and-sabc-coming-after-those-who-pay-their-tv-licences/"
+    },
+    {
+     "name": "Business Day",
+     "url": "https://www.businessday.co.za/economy/2026-12-07-economic-week-ahead-mining-and-manufacturing-data-to-help-gauge-health-of-economy/"
+    }
+   ]
+  },
+  {
+   "id": "spar-lawsuits-results-dec-2026",
+   "title": "Spar faces up to R2.27bn in claims from its largest franchisee after a year in which headline earnings fell about 70%",
+   "category": "Retail",
+   "published": "2026-12-07",
+   "summary": "Spar's results for the year to 25 September show revenue up 0.9% to about R133.4bn but headline earnings down 69.5% to R235m, and the group needed temporary covenant relief that has now expired. The Giannacopoulos Group, which runs about 45 stores, has a R2.1bn claim from 2022 over a membership dispute and a new R168m claim over the failed SAP rollout at the KwaZulu-Natal distribution centre. Spar denies liability on the larger claim and has provided R5.1m for the smaller one; management calls 2027 a year of rebuilding with R400m of targeted savings.",
+   "impact": {
+    "direction": "negative",
+    "magnitude": 2,
+    "horizon": "months",
+    "text": "Thin earnings, tighter debt covenants and litigation risk weigh on Spar's rating, while rivals may keep gaining grocery market share."
+   },
+   "stocks": [
+    {
+     "ticker": "SPP",
+     "name": "Spar Group",
+     "effect": "down",
+     "why": "Weak earnings, covenant pressure and legal claims"
+    },
+    {
+     "ticker": "SHP",
+     "name": "Shoprite",
+     "effect": "watch",
+     "why": "Could keep taking grocery share from Spar"
+    },
+    {
+     "ticker": "PIK",
+     "name": "Pick n Pay",
+     "effect": "watch",
+     "why": "Competes for the same independent-store shoppers"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Citizen",
+     "url": "https://www.citizen.co.za/business/has-spar-set-aside-r5-1m-to-settle-a-r168m-claim-while-facing-a-r2-1bn-lawsuit/"
+    },
+    {
+     "name": "BusinessTech",
+     "url": "https://businesstech.co.za/news/business/887643/spar-earnings-crash-70-in-one-year/"
+    },
+    {
+     "name": "Daily Investor",
+     "url": "https://dailyinvestor.com/retail/168506/spar-under-legal-attack-from-family-owned-retail-empire-that-owns-45-stores-and-employs-2800-people/"
+    }
+   ]
+  },
+  {
+   "id": "gauteng-coalitions-dec-2026",
+   "title": "EFF exits Tshwane and Ekurhuleni governing arrangements as Johannesburg runs on about eight days of cash",
+   "category": "Politics",
+   "published": "2026-12-08",
+   "summary": "The EFF has withdrawn from governing arrangements in Tshwane and Ekurhuleni over mayoral committee posts, a week after new administrations were formed. In Ekurhuleni the ANC-led coalition holds 128 of 224 seats, so the loss of both the EFF and MK Party would cost it its majority; MK says it has not left but is aggrieved. In Johannesburg, mayor Herman Mashaba says the city has cash for about eight days of operating costs against Treasury's 30-day guideline and is targeting R100m a week in extra collections.",
+   "impact": {
+    "direction": "negative",
+    "magnitude": 2,
+    "horizon": "months",
+    "text": "Unstable councils in Gauteng's three biggest metros raise the risk of service failures and late payments, a headwind for landlords, lenders and suppliers in the province."
+   },
+   "stocks": [
+    {
+     "ticker": "RDF",
+     "name": "Redefine Properties",
+     "effect": "watch",
+     "why": "Large Gauteng office and retail exposure"
+    },
+    {
+     "ticker": "GRT",
+     "name": "Growthpoint Properties",
+     "effect": "watch",
+     "why": "Gauteng landlord exposed to municipal services"
+    },
+    {
+     "ticker": "NED",
+     "name": "Nedbank",
+     "effect": "watch",
+     "why": "Public-sector and property lending exposure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BusinessTech",
+     "url": "https://businesstech.co.za/news/5-things/888036/south-african-city-that-expropriated-land-without-compensation-in-hot-water-and-eff-pulls-out-of-coalitions-in-two-major-metros/"
+    },
+    {
+     "name": "EWN",
+     "url": "https://www.ewn.co.za/2026/12/07/political-fallout-unfolding-with-ekurhuleni-mayor-s-new-coalition-administration"
+    },
+    {
+     "name": "BusinessTech",
+     "url": "https://businesstech.co.za/news/government/887891/anc-coalition-in-ekurhuleni-on-the-rocks/"
+    }
+   ]
+  },
+  {
+   "id": "eskom-grid-solar-dec-2026",
+   "title": "Eskom cuts load reduction by 94% as rooftop solar passes the combined capacity of Medupi and Kusile",
+   "category": "Energy",
+   "published": "2026-12-08",
+   "summary": "Eskom says load reduction has fallen 94% nationally, returning more than a million customers to normal supply, with seven of nine provinces now clear; Gauteng and KwaZulu-Natal remain partly affected, which Eskom blames on illegal connections and meter tampering. It estimates surplus capacity of up to 5 GW over the next few years and reports unplanned outages down by about 6,992 MW. The NTCSA estimates rooftop solar reached about 9,625 MW in November, more than the 9,600 MW peak of Medupi and Kusile together.",
+   "impact": {
+    "direction": "positive",
+    "magnitude": 2,
+    "horizon": "months",
+    "text": "A more reliable grid lowers diesel and downtime costs for retailers, miners and manufacturers, while growing self-generation erodes Eskom's sales base and municipal electricity revenue."
+   },
+   "stocks": [
+    {
+     "ticker": "SHP",
+     "name": "Shoprite",
+     "effect": "up",
+     "why": "Lower backup-power costs across stores"
+    },
+    {
+     "ticker": "BAW",
+     "name": "Barloworld",
+     "effect": "watch",
+     "why": "Less demand for emergency power equipment"
+    }
+   ],
+   "sources": [
+    {
+     "name": "EWN",
+     "url": "https://www.ewn.co.za/2026/12/06/eskom-says-load-reduction-dropped-94-across-the-country"
+    },
+    {
+     "name": "BusinessTech",
+     "url": "https://businesstech.co.za/news/5-things/888036/south-african-city-that-expropriated-land-without-compensation-in-hot-water-and-eff-pulls-out-of-coalitions-in-two-major-metros/"
+    }
+   ]
+  },
   {
    "id": "mtn-telkom-dec-2026",
    "title": "MTN renews its pursuit of Telkom, with Openserve the prize and regulators the main hurdle",
@@ -175,130 +390,6 @@
     {
      "name": "Business Day",
      "url": "https://www.businessday.co.za/companies/company-strategy/2026-12-08-a-two-horse-race-mtns-telkom-bid-could-shrink-the-field/"
-    }
-   ]
-  },
-  {
-   "id": "fed-day-markets-dec9-2026",
-   "title": "JSE edges up 0.4% as the rand and bonds hold steady ahead of an expected US rate hike",
-   "category": "Markets",
-   "published": "2026-12-08",
-   "summary": "The Top 40 rose about 0.4% on Tuesday and the rand traded near R17.37 to R17.40 to the dollar, while the benchmark 2035 bond yield held at about 8.6%. Futures pricing points to a 95% chance that the Federal Reserve raises rates by 25 bp tonight, with a small chance of 50 bp. Gold eased to about $3,779 and Brent slipped below $90 on expectations of a supply surplus.",
-   "impact": {
-    "direction": "neutral",
-    "magnitude": 2,
-    "horizon": "days",
-    "text": "A hike in line with expectations should have limited effect, but a larger move or a hawkish outlook would be a headwind for the rand, bonds and rate-sensitive shares."
-   },
-   "stocks": [
-    {
-     "ticker": "NPN",
-     "name": "Naspers",
-     "effect": "watch",
-     "why": "Large index weight sensitive to global risk appetite"
-    },
-    {
-     "ticker": "FSR",
-     "name": "FirstRand",
-     "effect": "watch",
-     "why": "Rate-sensitive bank tracks bond yields"
-    }
-   ],
-   "sources": [
-    {
-     "name": "CNBC Africa (Reuters)",
-     "url": "https://www.cnbcafrica.com/2026/south-african-rand-treads-water-as-focus-turns-to-fed-decision"
-    },
-    {
-     "name": "USAGold",
-     "url": "https://www.usagold.com/daily-precious-metals-market-report-december-8-2026/"
-    }
-   ]
-  },
-  {
-   "id": "data-week-dec-2026",
-   "title": "October retail sales today, then mining, factory and confidence data before Friday's Fitch review",
-   "category": "Economy",
-   "published": "2026-12-07",
-   "summary": "Stats SA publishes October retail sales today after 2.4% growth in September, followed on Thursday by October mining and manufacturing output and the quarterly FNB/BER consumer confidence index, which was -13 in Q3. Mining fell 5.9% in Q3 on platinum stoppages, and Absa economists expect PGM output to normalise; manufacturing was down 3.5% in September. Fitch is due to update South Africa's rating on Friday, likely after hours, having upgraded it in June.",
-   "impact": {
-    "direction": "mixed",
-    "magnitude": 2,
-    "horizon": "days to weeks",
-    "text": "Firm retail and mining numbers would support SA Inc shares and the case for a rate hold, while a Fitch outlook change could move bond yields either way."
-   },
-   "stocks": [
-    {
-     "ticker": "SHP",
-     "name": "Shoprite",
-     "effect": "watch",
-     "why": "Retail sales print sets tone for grocers"
-    },
-    {
-     "ticker": "IMP",
-     "name": "Impala Platinum",
-     "effect": "watch",
-     "why": "Mining data show if PGM output recovered"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Business Day",
-     "url": "https://www.businessday.co.za/economy/2026-12-07-economic-week-ahead-mining-and-manufacturing-data-to-help-gauge-health-of-economy/"
-    }
-   ]
-  },
-  {
-   "id": "tharisa-capex-dec-2026",
-   "title": "Tharisa more than doubles its capital budget to $480m for Karo and its underground move",
-   "category": "Mining",
-   "published": "2026-12-08",
-   "summary": "Tharisa plans to spend $480m in its 2027 financial year, up from $196.4m, with $220m for the Karo Platinum project in Zimbabwe, $180m for the shift underground at Tharisa Mine and $80m to sustain operations. The group swung to net debt of $38.8m at end-September from net cash of $69.8m, with free cash flow an outflow of $85.3m, but has $139m of undrawn facilities and recently released $288.2m from a bond. Production guidance of 150,000 to 170,000oz of PGMs is unchanged, and the shares closed 3.15% lower at R21.50 on Monday.",
-   "impact": {
-    "direction": "negative",
-    "magnitude": 1,
-    "horizon": "months",
-    "text": "Heavy spending and rising debt are a near-term headwind for cash returns, with the payoff depending on Karo's first ore and PGM prices."
-   },
-   "stocks": [
-    {
-     "ticker": "THA",
-     "name": "Tharisa",
-     "effect": "down",
-     "why": "Capex doubles and cash flow turns negative"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Business Day",
-     "url": "https://www.businessday.co.za/companies/2026-12-08-tharisa-budgets-480m-for-karo-and-sa-underground-mine-development/"
-    }
-   ]
-  },
-  {
-   "id": "invicta-kae-dec-2026",
-   "title": "Invicta sells its half of Kian Ann and buys back KMP to cut debt and grow offshore",
-   "category": "Companies",
-   "published": "2026-12-08",
-   "summary": "Invicta will receive about R451.5m for its 50% stake in Singapore-based Kian Ann Engineering and pay about R245m to take back full control of earthmoving parts supplier KMP, which it sold into the joint venture in 2024. It also takes 50.01% of UK undercarriage parts supplier Steve Woods, leaving a net cash inflow of about R83.3m after set-offs. The restructuring is meant to take effect on 1 January 2027, subject to conditions by end-May.",
-   "impact": {
-    "direction": "positive",
-    "magnitude": 1,
-    "horizon": "months",
-    "text": "Cash proceeds earmarked for debt reduction ease balance-sheet pressure after an earlier profit warning, a small tailwind for the share."
-   },
-   "stocks": [
-    {
-     "ticker": "IVT",
-     "name": "Invicta",
-     "effect": "up",
-     "why": "Net cash inflow earmarked for debt reduction"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Business Day",
-     "url": "https://www.businessday.co.za/companies/2026-12-08-invicta-buys-back-earthmoving-parts-business-from-joint-venture/"
     }
    ]
   },
@@ -383,214 +474,46 @@
    ]
   },
   {
-   "id": "house-prices-2027-dec-2026",
-   "title": "Pam Golding expects house prices to rise 3% to 5% next year as sales pick up in the second half",
-   "category": "Property",
-   "published": "2026-12-08",
-   "summary": "Pam Golding Properties forecasts house price growth of 3% to 5% in 2027, with Cape Town the strongest major market, and expects transactions to improve in the second half if rates start to fall. Homes now take about 10 weeks to sell, according to FNB, and ooba says first-time buyers put down average deposits of 8.5% with approval rates of 81.6%. Gauteng's recovery is seen as dependent on whether new coalition governments improve services, and oil prices remain the main swing factor for rates.",
-   "impact": {
-    "direction": "positive",
-    "magnitude": 1,
-    "horizon": "months",
-    "text": "A gradual housing recovery is a modest tailwind for mortgage lenders and residential landlords, though it hinges on rate cuts materialising."
-   },
-   "stocks": [
-    {
-     "ticker": "SBK",
-     "name": "Standard Bank",
-     "effect": "watch",
-     "why": "Largest home-loan book benefits from steadier demand"
-    },
-    {
-     "ticker": "FSR",
-     "name": "FirstRand",
-     "effect": "watch",
-     "why": "Mortgage growth tied to rate outlook"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Business Day",
-     "url": "https://www.businessday.co.za/companies/2026-12-08-sa-residential-property-market-eyes-gradual-recovery-next-year/"
-    }
-   ]
-  },
-  {
-   "id": "gdp-recession-avoided-dec-2026",
-   "title": "Economist warns growth will struggle to top 1% this year despite the narrow escape from recession",
-   "category": "Economy",
-   "published": "2026-12-08",
-   "summary": "Third-quarter GDP growth of 0.4% followed a revised 0.1% contraction in Q2, so South Africa narrowly avoided a technical recession. Finance and business services did most of the lifting, while mining fell by almost 6% and construction also shrank. CPUT economist Maarten van Doesburgh expects real growth of about 1% at most this year and flags Durban port delays, Middle East instability and commodity price swings as risks.",
-   "impact": {
-    "direction": "negative",
-    "magnitude": 1,
-    "horizon": "months",
-    "text": "Weak growth limits earnings upside for domestic cyclicals and keeps pressure on tax revenue, though it also argues against further rate hikes."
-   },
-   "stocks": [
-    {
-     "ticker": "ABG",
-     "name": "Absa",
-     "effect": "watch",
-     "why": "Credit growth tracks the weak economy"
-    }
-   ],
-   "sources": [
-    {
-     "name": "BusinessTech",
-     "url": "https://businesstech.co.za/news/finance/887963/south-africa-on-the-edge-of-a-technical-recession/"
-    }
-   ]
-  },
-  {
-   "id": "bird-flu-vaccination-dec-2026",
-   "title": "Poultry producers warn stalled bird flu vaccination leaves 39 million breeder and layer birds exposed",
-   "category": "Agriculture",
-   "published": "2026-12-08",
-   "summary": "The SA Poultry Association says mass vaccination has been stalled for nearly two years, with only one producer at one site vaccinating, while seven outbreaks have been recorded this year. About 39 million long-lived breeder and layer birds are at risk, and full vaccination could take up to a year once rules change. Agriculture minister Willie Aucamp has committed to revised protocols by the end of December; the 2023 outbreak cost farmers R10.5bn.",
-   "impact": {
-    "direction": "negative",
-    "magnitude": 1,
-    "horizon": "months",
-    "text": "A large outbreak would hit poultry producers' volumes and push up egg and chicken prices, while new vaccination rules by year-end would reduce that risk."
-   },
-   "stocks": [
-    {
-     "ticker": "ARL",
-     "name": "Astral Foods",
-     "effect": "watch",
-     "why": "Largest poultry producer exposed to outbreaks"
-    },
-    {
-     "ticker": "QFH",
-     "name": "Quantum Foods",
-     "effect": "watch",
-     "why": "Layer and egg business at risk"
-    },
-    {
-     "ticker": "RCL",
-     "name": "RCL Foods",
-     "effect": "watch",
-     "why": "Chicken operations exposed to disease risk"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Business Day TV",
-     "url": "https://www.businessday.co.za/bdtv/2026-12-08-watch-bird-flu-threatens-sa-poultry-sector-as-vaccination-delays-persist/"
-    },
-    {
-     "name": "Bizcommunity",
-     "url": "https://www.bizcommunity.com/article/sapa-warns-bird-flu-vaccination-delays-leave-poultry-sector-exposed-417899a"
-    }
-   ]
-  },
-  {
-   "id": "sarb-ai-paper-dec-2026",
-   "title": "Reserve Bank and regulators flag governance gaps as banks lead AI adoption",
-   "category": "Banking",
+   "id": "steinhoff-cfo-fine-dec-2026",
+   "title": "FSCA fines former Steinhoff CFO Ben la Grange R290.6m over false financial statements",
+   "category": "Companies",
    "published": "2026-12-07",
-   "summary": "A discussion paper from the Reserve Bank, its Prudential Authority and the FSCA shows about 52% of banks and half of payment providers actively use AI, against single digits in insurance and lending. Only 30% of adopting firms have board-level AI oversight and 28% validate their models, and data privacy, security and POPIA compliance top the list of concerns. The regulators also warn that stronger AI tools enable more sophisticated cyberattacks, and comments are due by 26 February.",
+   "summary": "The Financial Sector Conduct Authority has fined former Steinhoff finance chief Andries (Ben) la Grange R290.6m plus interest for his role in publishing false and misleading results for the 2015 and 2016 financial years and the first half of 2017. The case includes a fabricated invoice of about 23.5m euros processed in late 2016. La Grange pleaded guilty to fraud in 2024 and is serving an effective five-year sentence; the fine follows a R359m penalty on another former executive earlier this year.",
    "impact": {
     "direction": "neutral",
     "magnitude": 1,
-    "horizon": "months to a year",
-    "text": "Likely rules on AI governance add compliance costs for banks and insurers but are unlikely to move shares in the near term."
-   },
-   "stocks": [
-    {
-     "ticker": "CPI",
-     "name": "Capitec",
-     "effect": "watch",
-     "why": "Digital-first bank faces new AI governance rules"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Business Day",
-     "url": "https://www.businessday.co.za/economy/2026-12-07-reserve-bank-flags-ai-risks-in-sas-financial-sector/"
-    }
-   ]
-  },
-  {
-   "id": "transnet-cyber-dec-2026",
-   "title": "Transnet says all container terminals have resumed after malware, but Durban's backlog still runs into January",
-   "category": "Logistics",
-   "published": "2026-12-08",
-   "summary": "Transnet said on Tuesday that all its container terminals had resumed operations, a day after Durban's Pier 1 came back online following the malware attack detected on 4 December. The incident had forced a force majeure declaration across five container terminals; early checks indicate no company data was compromised. The separately run Durban Gateway Terminal was not hit but still faces delays from an August system glitch expected to last into January, and Agbiz says port backlogs helped drive a slump in farmers' export expectations.",
-   "impact": {
-    "direction": "mixed",
-    "magnitude": 1,
-    "horizon": "days to weeks",
-    "text": "A quick restart limits the damage, though cargo that piled up over the weekend adds to peak-season delays for importers and fruit exporters."
-   },
-   "stocks": [
-    {
-     "ticker": "SHP",
-     "name": "Shoprite",
-     "effect": "watch",
-     "why": "Festive-season imports depend on Durban throughput"
-    },
-    {
-     "ticker": "BVT",
-     "name": "Bidvest",
-     "effect": "watch",
-     "why": "Freight and port services exposed to Durban delays"
-    },
-    {
-     "ticker": "KAP",
-     "name": "KAP",
-     "effect": "watch",
-     "why": "Logistics and manufacturing units face supply delays"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Business Day",
-     "url": "https://www.businessday.co.za/economy/2026-12-07-transnet-restores-operating-system-after-cyberattack-hits-container-terminals/"
-    },
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://infosecurity-magazine.com/news/south-african-port-transnet-force"
-    }
-   ]
-  },
-  {
-   "id": "joburg-finances-dec-2026",
-   "title": "Johannesburg has cash for about eight days as Mashaba targets R100m a week in collections",
-   "category": "Politics",
-   "published": "2026-12-07",
-   "summary": "Johannesburg mayor Herman Mashaba said the city holds cash for about eight days of operating costs, far below the 30 days Treasury recommends, and owes creditors about R14bn while residents and businesses owe it R78bn. His 100-day plan aims to collect R100m a week and lift the collection rate to at least 90%, with talks under way on the city's Eskom debt. The infrastructure backlog is put at R220bn and the city was downgraded by GCR the week before.",
-   "impact": {
-    "direction": "negative",
-    "magnitude": 2,
     "horizon": "months",
-    "text": "The city produces about 16% of GDP, so service failures and tougher collections weigh on Gauteng businesses, landlords and lenders exposed to municipal payments."
+    "text": "Large personal penalties signal tougher enforcement of reporting standards, modestly supportive of governance confidence in JSE-listed companies."
    },
-   "stocks": [
-    {
-     "ticker": "RDF",
-     "name": "Redefine Properties",
-     "effect": "watch",
-     "why": "Large Johannesburg office and retail exposure"
-    },
-    {
-     "ticker": "GRT",
-     "name": "Growthpoint Properties",
-     "effect": "watch",
-     "why": "Gauteng landlord exposed to municipal services and rates"
-    },
-    {
-     "ticker": "NED",
-     "name": "Nedbank",
-     "effect": "watch",
-     "why": "Public-sector and property lending exposure"
-    }
-   ],
+   "stocks": [],
    "sources": [
     {
-     "name": "Business Day",
-     "url": "https://www.businessday.co.za/news/2026-12-07-joburg-faces-cash-crunch-with-only-eight-days-reserves/"
+     "name": "BusinessTech",
+     "url": "https://businesstech.co.za/news/finance/888014/former-top-jse-listed-cfo-fined-r290-6-million-for-fabricating-invoices-and-falsifying-company-results/"
+    },
+    {
+     "name": "IOL",
+     "url": "https://iol.co.za/business/2026-12-07-former-steinhoff-cfo-fined-r2906-million-by-fsca/"
+    }
+   ]
+  },
+  {
+   "id": "jobs-plan-dec-2026",
+   "title": "Government and business agree sector plans aimed at 225,000 jobs and R74bn of extra GDP by 2030",
+   "category": "Economy",
+   "published": "2026-12-07",
+   "summary": "Government and business leaders have agreed on a set of sector interventions intended to create about 225,000 jobs and add R74bn to GDP by 2030. The plan comes as recent data show weak investment and household consumption, with growth this year expected to struggle to top 1%. Delivery will depend on reforms already under way in energy, logistics and municipal services.",
+   "impact": {
+    "direction": "positive",
+    "magnitude": 1,
+    "horizon": "years",
+    "text": "Credible follow-through would support SA Inc earnings and the rating outlook, but markets are likely to wait for evidence of implementation."
+   },
+   "stocks": [],
+   "sources": [
+    {
+     "name": "Daily Investor",
+     "url": "https://dailyinvestor.com/investing/168546/herman-mashabas-100-day-plan-for-johannesburg-and-trump-demands-giant-interest-rate-cut/"
     }
    ]
   }
@@ -701,7 +624,7 @@
   {
    "date": "2026-12-09",
    "event": "Stats SA October retail sales; US Federal Reserve rate decision",
-   "why": "Forecasts put retail sales growth near 2.3% after September's 2.4%; markets price about a 95% chance of a 25 bp Fed hike, decision at about 21:00 SAST"
+   "why": "Nedbank expects retail sales growth of about 2% after September's 2.4%; markets price about a 95% chance of a 25 bp Fed hike, decision at about 21:00 SAST"
   },
   {
    "date": "2026-12-10",
