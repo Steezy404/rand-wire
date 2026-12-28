@@ -1,519 +1,557 @@
 {
  "schema": 1,
  "edition": {
-  "issued": "2026-12-09T06:55:00+02:00",
-  "label": "Wednesday morning edition",
-  "next": "2026-12-09T19:47:00+02:00"
+  "issued": "2026-12-28T06:51:51+02:00",
+  "label": "Monday morning edition",
+  "next": "2026-12-28T19:47:00+02:00"
  },
  "lead": {
-  "title": "The rand holds near R17.40 and gold steadies as markets brace for a near-certain US rate hike tonight, with October retail sales the local test today",
-  "dek": "Traders price about a 95% chance that the Federal Reserve lifts rates by 25 bp tonight, so the rand, the 2035 bond near 8.6% and gold near $3,756 are treading water. At home, Spar's R2.27bn legal exposure, fresh strain in the Tshwane and Ekurhuleni coalitions and Friday's Fitch review sit alongside better news on Eskom's grid."
+  "title": "The JSE and rand reopen after Christmas with the rand near R17.72 and Wednesday's Fed minutes the main test, as gold heads for its weakest year since 2013 and a Chilean court extends the shutdown of Anglo American's Los Bronces copper mine",
+  "dek": "Markets price at least two more US rate hikes in 2027, starting in late January, which keeps the dollar firm and pressure on the rand, gold and SA bond yields in a thin final week. At home, petrol still points to a small increase on 6 January while diesel should fall by more than R1 a litre, and AGOA duty-free access ends on Friday."
  },
  "mood": {
-  "score": 46,
-  "label": "Guarded",
-  "why": "A steady rand, Brent below $90 and a sharp drop in Eskom load reduction offer support. A near-certain US hike tonight, metro coalition instability, AGOA's 1 January expiry and Friday's Fitch review keep investors cautious."
+  "score": 41,
+  "label": "Cautious",
+  "why": "A diesel cut of more than R1 a litre, steady power, new electricity trading rules and continued deal-making in property and empowerment lend some support. A rand near its weakest levels of 2026, gold's worst year since 2013, expected US hikes, slowing Chinese industrial profits and the end of AGOA preferences keep the mood guarded."
  },
  "market": [
   {
    "name": "USD/ZAR",
-   "value": "17.40",
+   "value": "17.72",
    "change": "",
    "dir": "flat",
-   "note": "Reference rate R17.3958, Wednesday 9 Dec 01:58 SAST (EBNewsDaily); BusinessTech had R17.41 on Tuesday morning"
+   "note": "Indicative Sun 27 Dec (Daily Investor); Business Day had R17.75 on Thu 24 Dec, near the year's weakest. A lower number means a stronger rand. Local desks reopen Mon 28 Dec"
   },
   {
    "name": "EUR/ZAR",
-   "value": "18.90",
+   "value": "18.99",
    "change": "",
    "dir": "flat",
-   "note": "Reference rate R18.9047, Wednesday 9 Dec early (EBNewsDaily)"
+   "note": "Sat 26 Dec (EBNewsDaily, carried); BusinessTech also had R18.99 on Fri 25 Dec"
   },
   {
    "name": "GBP/ZAR",
-   "value": "22.61",
+   "value": "22.70",
    "change": "",
    "dir": "flat",
-   "note": "Reference rate R22.6091, Wednesday 9 Dec early (EBNewsDaily)"
+   "note": "Sat 26 Dec (EBNewsDaily, carried); BusinessTech had R22.68 on Fri 25 Dec"
   },
   {
    "name": "JSE Top 40",
-   "value": "102,648",
-   "change": "+0.40%",
+   "value": "103,470",
+   "change": "+0.82%",
    "dir": "up",
-   "note": "Tuesday 8 Dec, 17:07 delayed quote (Sharenet, carried from the previous edition)"
+   "note": "Close of the shortened session, Thu 24 Dec (carried). No local trade since; the JSE reopens Mon 28 Dec"
   },
   {
    "name": "JSE All Share",
-   "value": "110,493",
-   "change": "+0.30%",
+   "value": "111,711",
+   "change": "+0.72%",
    "dir": "up",
-   "note": "Tuesday 8 Dec, 17:07 delayed quote (Sharenet, carried from the previous edition)"
+   "note": "Close Thu 24 Dec, fifth straight gain (carried). Down about 7% for 2026 to 15 Dec on a price basis, its worst year since 2018 (Bloomberg via Daily Investor)"
   },
   {
    "name": "R2035 bond",
-   "value": "8.60%",
+   "value": "8.50%",
    "change": "",
    "dir": "flat",
-   "note": "Tuesday 8 Dec, benchmark 2035 yield steady in early deals (Reuters via CNBC Africa)"
+   "note": "Steady, Thu 24 Dec (Reuters via Business Recorder, carried); a higher yield means a lower bond price"
   },
   {
    "name": "Gold",
-   "value": "$3,756",
-   "change": "",
-   "dir": "flat",
-   "note": "Spot $3,755.69, little changed at 03:20 SAST Wednesday 9 Dec (Business Recorder)"
-  },
-  {
-   "name": "Platinum",
-   "value": "$1,338",
-   "change": "-0.6%",
-   "dir": "down",
-   "note": "Spot $1,337.89 at 03:20 SAST Wednesday 9 Dec (Business Recorder)"
+   "value": "$3,639",
+   "change": "+0.36%",
+   "dir": "up",
+   "note": "Spot on 25 Dec (Kitco via Pluang, carried); Kalkine had about $3,648 on 24 Dec. Down roughly 16% in 2026, its weakest year since 2013"
   },
   {
    "name": "Brent oil",
-   "value": "$89.56",
-   "change": "-0.37%",
-   "dir": "down",
-   "note": "Early Tuesday 8 Dec trade (Analytics Insight); BusinessTech had $89.58 on Tuesday morning"
+   "value": "$90.80",
+   "change": "+0.9% wk",
+   "dir": "up",
+   "note": "Christmas Eve, Thu 24 Dec, up 0.9% over the shortened week (Nation Thailand); on course for a gain of about 48% in 2026. No trade on 25 Dec"
+  },
+  {
+   "name": "US 10-year yield",
+   "value": "5.03%",
+   "change": "",
+   "dir": "flat",
+   "note": "About 5.03% on Thu 24 Dec (Kalkine), near a 24-year high of 5.31% set on 5 Oct; high US yields draw money away from the rand"
   },
   {
    "name": "Repo rate",
    "value": "7.25%",
    "change": "held 19 Nov",
    "dir": "flat",
-   "note": "October CPI 5.2% (Stats SA); November CPI due 15 Dec, next MPC 28 Jan"
+   "note": "November CPI 5.4%; next MPC decision 28 Jan 2027"
   }
  ],
  "sectors": [
   {
    "name": "SA bonds",
-   "tilt": 0,
-   "why": "Lower oil and a steady rand help, but a US hike tonight, AGOA uncertainty and Friday's Fitch review keep yields near 8.6%."
+   "tilt": -1,
+   "why": "The 2035 yield sits near 8.50%, but US 10-year yields near 5%, expected US hikes and the NSFAS funding gap keep pressure on SA yields."
   },
   {
    "name": "Banks",
    "tilt": 0,
-   "why": "Rates near their peak help, but weak business confidence and cash-strapped Gauteng metros with shaky coalitions weigh."
+   "why": "FirstRand's Aldermore sale could close off UK motor finance risk, but higher-for-longer rates and weak growth weigh on credit demand."
   },
   {
    "name": "Listed property",
-   "tilt": 0,
-   "why": "Prime mall values look firm, but coalition turmoil in Tshwane and Ekurhuleni and Johannesburg's thin cash buffer raise service-delivery risk."
+   "tilt": -1,
+   "why": "Higher-for-longer rates and municipal electricity increases weigh on landlords, though big retail portfolio deals show buyers still pay for prime malls."
   },
   {
-   "name": "Gold miners",
-   "tilt": 2,
-   "why": "Gold near $3,756 still supports margins, and Gold Fields' exit from its Northern Star pursuit removes deal risk."
+   "name": "Gold & PGM miners",
+   "tilt": -1,
+   "why": "Gold is down about 16% in 2026 and US hike bets cap a rebound, while platinum near $1,400 remains about half its January peak despite fund managers' overweight stance."
   },
   {
-   "name": "PGM miners",
-   "tilt": 0,
-   "why": "Platinum slipped to about $1,338 and Thursday's mining data will show whether output recovered from Q3 stoppages."
+   "name": "Diversified & base metal miners",
+   "tilt": -1,
+   "why": "The extended Los Bronces shutdown hits Anglo American's copper output and Chinese industrial profit growth slowed sharply in November."
+  },
+  {
+   "name": "Coal miners",
+   "tilt": 1,
+   "why": "Argus sees record coal demand in 2027 and a higher Richards Bay price, though rail capacity still caps export volumes."
   },
   {
    "name": "Energy & chemicals",
    "tilt": 0,
-   "why": "Brent below $90 eases fuel costs and points to a January petrol cut, but trims Sasol's fuel margins."
+   "why": "Brent near $91 and up about 48% this year supports Sasol's fuel prices, while expectations of a 2027 surplus point to softer prices ahead."
   },
   {
    "name": "Food & general retail",
    "tilt": -1,
-   "why": "Spar's earnings slump and legal claims highlight pressure in groceries, and today's October sales data are a near-term test."
+   "why": "A weak rand, electricity increases near 9%, a petrol price pointing slightly higher and widespread illicit trade keep pressure on margins and household budgets."
   },
   {
-   "name": "Agriculture & food producers",
+   "name": "Exporters to the US (autos, citrus, wine)",
    "tilt": -1,
-   "why": "US demands before the AGOA exit, stalled bird flu vaccination and input costs weigh."
+   "why": "AGOA duty-free access ends on 1 January with no deal in sight, adding tariff costs on about $1.7bn of goods."
   },
   {
-   "name": "Telecoms",
+   "name": "Logistics & transport",
    "tilt": 1,
-   "why": "MTN's renewed interest in Telkom puts a value on fixed-line assets, though any deal faces a long competition review."
-  },
-  {
-   "name": "Utilities & power users",
-   "tilt": 1,
-   "why": "Eskom's load reduction is down 94% and rooftop solar now exceeds Medupi and Kusile combined, easing supply risk for industry."
+   "why": "A diesel cut of more than R1 a litre in January eases costs for hauliers and car rental fleets, though Transnet's losses keep tariff risk alive."
   }
  ],
  "stories": [
   {
-   "id": "fed-day-markets-dec9-2026",
-   "title": "Rand, bonds and gold tread water as markets price a 95% chance of a US rate hike tonight",
+   "id": "markets-reopen-fed-minutes-dec28-2026",
+   "title": "JSE and rand desks reopen into a short final week, with Wednesday's Fed minutes the main test after two US hikes in 2026",
    "category": "Markets",
-   "published": "2026-12-09",
-   "summary": "The rand was near R17.40 to the dollar early on Wednesday and the benchmark 2035 bond yield held around 8.6%, while spot gold was little changed near $3,756 an ounce. CME futures imply about a 95% chance that the Federal Reserve raises rates by 25 bp at about 21:00 SAST, with a 5% chance of 50 bp; US November CPI follows on Thursday. Investec's Annabel Bishop expects the rand to stay volatile and to firm if the hike does not happen.",
+   "published": "2026-12-27",
+   "summary": "Local markets reopen on Monday after the Christmas break, with the rand near R17.72 and close to its weakest levels of the year. The Federal Reserve raised rates twice in 2026 and markets price at least two more quarter-point hikes in 2027, including one in late January, according to LSEG data cited by Reuters. Minutes of the 8 to 9 December meeting are due on Wednesday, and US core PCE inflation for November ran at 3.4%. New Year's Day closes US and local markets on Friday.",
    "impact": {
-    "direction": "neutral",
+    "direction": "negative",
     "magnitude": 2,
-    "horizon": "days",
-    "text": "A hike in line with pricing should have limited effect, but a 50 bp move or hawkish guidance for January would be a headwind for the rand, bonds and rate-sensitive shares."
+    "horizon": "days to weeks",
+    "text": "A hawkish tone in the minutes would support the dollar and US yields, a headwind for the rand, SA bonds and rate-sensitive shares. Thin year-end trade can exaggerate moves either way."
    },
    "stocks": [
-    {
-     "ticker": "NPN",
-     "name": "Naspers",
-     "effect": "watch",
-     "why": "Large index weight sensitive to global risk appetite"
-    },
     {
      "ticker": "FSR",
      "name": "FirstRand",
      "effect": "watch",
-     "why": "Rate-sensitive bank tracks bond yields"
+     "why": "Rand-sensitive bank stock in thin trade"
     },
     {
-     "ticker": "GFI",
-     "name": "Gold Fields",
+     "ticker": "NPN",
+     "name": "Naspers",
      "effect": "watch",
-     "why": "Gold price reacts to US rate path"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Business Recorder (Reuters)",
-     "url": "https://www.brecorder.com/news/40452763/gold-subdued-as-us-fed-rate-decision-looms"
-    },
-    {
-     "name": "CNBC Africa (Reuters)",
-     "url": "https://www.cnbcafrica.com/2026/south-african-rand-treads-water-as-focus-turns-to-fed-decision"
-    },
-    {
-     "name": "Wisevoter",
-     "url": "https://wisevoter.com/world/za/2026/12/08/rand-weakens-us-rate-hike-expectations"
-    }
-   ]
-  },
-  {
-   "id": "data-week-dec-2026",
-   "title": "October retail sales land today, then mining, factory and confidence data before Friday's Fitch review",
-   "category": "Economy",
-   "published": "2026-12-08",
-   "summary": "Stats SA publishes October retail sales today, with Nedbank forecasting growth of about 2% after September's 2.4% as inflation, fuel costs and borrowing costs limit gains. On Thursday, October mining output is expected to be down about 6% year on year and manufacturing about 3%, alongside the quarterly FNB/BER consumer confidence index, which was -13 in Q3. Fitch is due to update South Africa's rating on Friday after S&P's upgrade on 27 November.",
-   "impact": {
-    "direction": "mixed",
-    "magnitude": 2,
-    "horizon": "days to weeks",
-    "text": "Firm retail and mining numbers would support SA Inc shares and the case for a rate hold, while a Fitch outlook change could move bond yields either way."
-   },
-   "stocks": [
-    {
-     "ticker": "SHP",
-     "name": "Shoprite",
-     "effect": "watch",
-     "why": "Retail sales print sets tone for grocers"
-    },
-    {
-     "ticker": "IMP",
-     "name": "Impala Platinum",
-     "effect": "watch",
-     "why": "Mining data show if PGM output recovered"
-    }
-   ],
-   "sources": [
-    {
-     "name": "BusinessTech",
-     "url": "https://businesstech.co.za/news/5-things/887913/name-change-for-iconic-landmark-after-113-years-in-south-africa-and-sabc-coming-after-those-who-pay-their-tv-licences/"
-    },
-    {
-     "name": "Business Day",
-     "url": "https://www.businessday.co.za/economy/2026-12-07-economic-week-ahead-mining-and-manufacturing-data-to-help-gauge-health-of-economy/"
-    }
-   ]
-  },
-  {
-   "id": "spar-lawsuits-results-dec-2026",
-   "title": "Spar faces up to R2.27bn in claims from its largest franchisee after a year in which headline earnings fell about 70%",
-   "category": "Retail",
-   "published": "2026-12-07",
-   "summary": "Spar's results for the year to 25 September show revenue up 0.9% to about R133.4bn but headline earnings down 69.5% to R235m, and the group needed temporary covenant relief that has now expired. The Giannacopoulos Group, which runs about 45 stores, has a R2.1bn claim from 2022 over a membership dispute and a new R168m claim over the failed SAP rollout at the KwaZulu-Natal distribution centre. Spar denies liability on the larger claim and has provided R5.1m for the smaller one; management calls 2027 a year of rebuilding with R400m of targeted savings.",
-   "impact": {
-    "direction": "negative",
-    "magnitude": 2,
-    "horizon": "months",
-    "text": "Thin earnings, tighter debt covenants and litigation risk weigh on Spar's rating, while rivals may keep gaining grocery market share."
-   },
-   "stocks": [
-    {
-     "ticker": "SPP",
-     "name": "Spar Group",
-     "effect": "down",
-     "why": "Weak earnings, covenant pressure and legal claims"
-    },
-    {
-     "ticker": "SHP",
-     "name": "Shoprite",
-     "effect": "watch",
-     "why": "Could keep taking grocery share from Spar"
-    },
-    {
-     "ticker": "PIK",
-     "name": "Pick n Pay",
-     "effect": "watch",
-     "why": "Competes for the same independent-store shoppers"
-    }
-   ],
-   "sources": [
-    {
-     "name": "The Citizen",
-     "url": "https://www.citizen.co.za/business/has-spar-set-aside-r5-1m-to-settle-a-r168m-claim-while-facing-a-r2-1bn-lawsuit/"
-    },
-    {
-     "name": "BusinessTech",
-     "url": "https://businesstech.co.za/news/business/887643/spar-earnings-crash-70-in-one-year/"
-    },
-    {
-     "name": "Daily Investor",
-     "url": "https://dailyinvestor.com/retail/168506/spar-under-legal-attack-from-family-owned-retail-empire-that-owns-45-stores-and-employs-2800-people/"
-    }
-   ]
-  },
-  {
-   "id": "gauteng-coalitions-dec-2026",
-   "title": "EFF exits Tshwane and Ekurhuleni governing arrangements as Johannesburg runs on about eight days of cash",
-   "category": "Politics",
-   "published": "2026-12-08",
-   "summary": "The EFF has withdrawn from governing arrangements in Tshwane and Ekurhuleni over mayoral committee posts, a week after new administrations were formed. In Ekurhuleni the ANC-led coalition holds 128 of 224 seats, so the loss of both the EFF and MK Party would cost it its majority; MK says it has not left but is aggrieved. In Johannesburg, mayor Herman Mashaba says the city has cash for about eight days of operating costs against Treasury's 30-day guideline and is targeting R100m a week in extra collections.",
-   "impact": {
-    "direction": "negative",
-    "magnitude": 2,
-    "horizon": "months",
-    "text": "Unstable councils in Gauteng's three biggest metros raise the risk of service failures and late payments, a headwind for landlords, lenders and suppliers in the province."
-   },
-   "stocks": [
-    {
-     "ticker": "RDF",
-     "name": "Redefine Properties",
-     "effect": "watch",
-     "why": "Large Gauteng office and retail exposure"
+     "why": "Rand hedge that gains when the rand weakens"
     },
     {
      "ticker": "GRT",
      "name": "Growthpoint Properties",
      "effect": "watch",
-     "why": "Gauteng landlord exposed to municipal services"
-    },
-    {
-     "ticker": "NED",
-     "name": "Nedbank",
-     "effect": "watch",
-     "why": "Public-sector and property lending exposure"
-    }
-   ],
-   "sources": [
-    {
-     "name": "BusinessTech",
-     "url": "https://businesstech.co.za/news/5-things/888036/south-african-city-that-expropriated-land-without-compensation-in-hot-water-and-eff-pulls-out-of-coalitions-in-two-major-metros/"
-    },
-    {
-     "name": "EWN",
-     "url": "https://www.ewn.co.za/2026/12/07/political-fallout-unfolding-with-ekurhuleni-mayor-s-new-coalition-administration"
-    },
-    {
-     "name": "BusinessTech",
-     "url": "https://businesstech.co.za/news/government/887891/anc-coalition-in-ekurhuleni-on-the-rocks/"
-    }
-   ]
-  },
-  {
-   "id": "eskom-grid-solar-dec-2026",
-   "title": "Eskom cuts load reduction by 94% as rooftop solar passes the combined capacity of Medupi and Kusile",
-   "category": "Energy",
-   "published": "2026-12-08",
-   "summary": "Eskom says load reduction has fallen 94% nationally, returning more than a million customers to normal supply, with seven of nine provinces now clear; Gauteng and KwaZulu-Natal remain partly affected, which Eskom blames on illegal connections and meter tampering. It estimates surplus capacity of up to 5 GW over the next few years and reports unplanned outages down by about 6,992 MW. The NTCSA estimates rooftop solar reached about 9,625 MW in November, more than the 9,600 MW peak of Medupi and Kusile together.",
-   "impact": {
-    "direction": "positive",
-    "magnitude": 2,
-    "horizon": "months",
-    "text": "A more reliable grid lowers diesel and downtime costs for retailers, miners and manufacturers, while growing self-generation erodes Eskom's sales base and municipal electricity revenue."
-   },
-   "stocks": [
-    {
-     "ticker": "SHP",
-     "name": "Shoprite",
-     "effect": "up",
-     "why": "Lower backup-power costs across stores"
-    },
-    {
-     "ticker": "BAW",
-     "name": "Barloworld",
-     "effect": "watch",
-     "why": "Less demand for emergency power equipment"
-    }
-   ],
-   "sources": [
-    {
-     "name": "EWN",
-     "url": "https://www.ewn.co.za/2026/12/06/eskom-says-load-reduction-dropped-94-across-the-country"
-    },
-    {
-     "name": "BusinessTech",
-     "url": "https://businesstech.co.za/news/5-things/888036/south-african-city-that-expropriated-land-without-compensation-in-hot-water-and-eff-pulls-out-of-coalitions-in-two-major-metros/"
-    }
-   ]
-  },
-  {
-   "id": "mtn-telkom-dec-2026",
-   "title": "MTN renews its pursuit of Telkom, with Openserve the prize and regulators the main hurdle",
-   "category": "Companies",
-   "published": "2026-12-08",
-   "summary": "MTN is back in early-stage talks to buy Telkom about four years after the last attempt collapsed, with the Openserve fibre network, which passes 1.6 million homes and has over 870,000 customers, as the main draw. Telkom is now valued at about R35bn, roughly double its 2022 level, and the state's 40.5% stake means any deal depends on government agreeing to sell or swap shares. A combined group would hold more than half of mobile subscribers, so regulators may demand disposals or open-access commitments, and approval could take 18 months to two years.",
-   "impact": {
-    "direction": "mixed",
-    "magnitude": 2,
-    "horizon": "months",
-    "text": "Bid interest supports Telkom's valuation, while MTN holders weigh deal cost and regulatory conditions; rivals face a stronger competitor in fixed and mobile."
-   },
-   "stocks": [
-    {
-     "ticker": "TKG",
-     "name": "Telkom",
-     "effect": "up",
-     "why": "Takeover interest supports the share price"
-    },
-    {
-     "ticker": "MTN",
-     "name": "MTN Group",
-     "effect": "watch",
-     "why": "Deal cost, share issuance and remedies unclear"
-    },
-    {
-     "ticker": "VOD",
-     "name": "Vodacom",
-     "effect": "watch",
-     "why": "Faces a larger combined rival"
+     "why": "Property valuations hinge on bond yields"
     }
    ],
    "sources": [
     {
      "name": "Business Day",
-     "url": "https://www.businessday.co.za/companies/company-strategy/2026-12-08-a-two-horse-race-mtns-telkom-bid-could-shrink-the-field/"
+     "url": "https://www.businessday.co.za/markets/2026-12-27-wall-street-week-ahead-fed-minutes-to-close-out-volatile-year-for-us-stocks/"
+    },
+    {
+     "name": "Business Day",
+     "url": "https://www.businessday.co.za/markets/2026-12-24-rand-heads-into-christmas-near-its-weakest-level-this-year/"
     }
    ]
   },
   {
-   "id": "gold-fields-withdraws-nst-dec-2026",
-   "title": "Gold Fields withdraws its revised Northern Star offer after the board refuses to engage",
+   "id": "anglo-los-bronces-shutdown-dec2026",
+   "title": "Chilean court extends the shutdown of Anglo American's Los Bronces copper mine to 15 January",
    "category": "Mining",
-   "published": "2026-12-08",
-   "summary": "Northern Star's board unanimously rejected Gold Fields' improved proposal, which valued it at about A$27.62 a share with an extra A$2.50 in cash, and declined to grant due diligence access. Gold Fields then withdrew the offer, saying it could not progress without engagement and would stay disciplined. Gold Fields shares were about 2% higher on Tuesday afternoon, while Northern Star fell 1% in Sydney. Activist Elliott, which holds over 6% of Northern Star, had pushed for talks.",
-   "impact": {
-    "direction": "positive",
-    "magnitude": 2,
-    "horizon": "days to weeks",
-    "text": "Removing the prospect of heavy share issuance and a large cash outlay eases dilution worries for Gold Fields holders, though the group loses a route to scale in Australia."
-   },
-   "stocks": [
-    {
-     "ticker": "GFI",
-     "name": "Gold Fields",
-     "effect": "up",
-     "why": "Dilution and deal-cost risk falls away"
-    },
-    {
-     "ticker": "HAR",
-     "name": "Harmony Gold",
-     "effect": "watch",
-     "why": "Sector re-rating hinges on gold and M&A appetite"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Mining.com.au",
-     "url": "https://mining.com.au/gold-fields-withdraws-bid-to-buy-northern-star/"
-    },
-    {
-     "name": "Business Day",
-     "url": "https://www.businessday.co.za/companies/2026-12-08-not-sweet-enough-northern-star-rejects-gold-fields-revised-offer/"
-    },
-    {
-     "name": "News24",
-     "url": "https://www.news24.com/business/companies/northern-star-rejects-latest-takeover-offer-from-gold-fields-20261208-0471"
-    }
-   ]
-  },
-  {
-   "id": "agoa-us-letter-dec-2026",
-   "title": "US sends a new letter of demands on AGOA as South Africa's duty-free access nears its 1 January end",
-   "category": "Politics",
-   "published": "2026-12-08",
-   "summary": "Trade minister Parks Tau said Pretoria had received a fresh US letter listing outstanding issues on AGOA eligibility and had not yet reviewed it; South Africa has 24 days to respond. He pointed to concessions already made on US poultry and pork access. AGOA preferences cover about $1.7bn of exports, roughly 10% of shipments to the US, and analysts estimate losing them adds about 3.4% in tariffs rather than blocking trade. Vehicles, citrus, wine and macadamias are most exposed.",
+   "published": "2026-12-27",
+   "summary": "Chile's Second Environmental Court has extended the shutdown of Los Bronces after discharges into a river that supplies parts of Santiago, which Anglo American attributes to record snowmelt. The mine produced 164,600 tonnes of copper in 2025. Chile's government has also filed a criminal complaint against Anglo executives, and the company says it will assess the effect on output, costs and legal proceedings in due course.",
    "impact": {
     "direction": "negative",
     "magnitude": 2,
     "horizon": "weeks to months",
-    "text": "A negotiated reprieve would be a tailwind for exporters and the rand, while a hard exit on 1 January adds costs for carmakers and fruit and wine producers."
+    "text": "Lost copper output and possible legal costs are a headwind for Anglo American, one of the JSE's largest miners. The extension adds to a run of operational setbacks for the group."
    },
    "stocks": [
     {
-     "ticker": "MTH",
-     "name": "Motus",
-     "effect": "watch",
-     "why": "Vehicle trade with the US faces higher tariffs"
+     "ticker": "AGL",
+     "name": "Anglo American",
+     "effect": "down",
+     "why": "Copper output and legal costs at risk"
     },
     {
-     "ticker": "ARL",
-     "name": "Astral Foods",
+     "ticker": "GLN",
+     "name": "Glencore",
      "effect": "watch",
-     "why": "US poultry access concessions could add import competition"
-    },
-    {
-     "ticker": "RCL",
-     "name": "RCL Foods",
-     "effect": "watch",
-     "why": "Chicken business exposed to US poultry concessions"
+     "why": "Peer copper producer may gain from tighter supply"
     }
    ],
    "sources": [
     {
-     "name": "News24",
-     "url": "https://www.news24.com/business/us-sends-sa-an-agoa-letter-of-demand-20261208/"
+     "name": "Business Day (Reuters)",
+     "url": "https://www.businessday.co.za/world/international-companies/2026-12-27-chilean-court-orders-extension-of-shutdown-at-anglo-americans-copper-mine/"
     }
    ]
   },
   {
-   "id": "steinhoff-cfo-fine-dec-2026",
-   "title": "FSCA fines former Steinhoff CFO Ben la Grange R290.6m over false financial statements",
-   "category": "Companies",
-   "published": "2026-12-07",
-   "summary": "The Financial Sector Conduct Authority has fined former Steinhoff finance chief Andries (Ben) la Grange R290.6m plus interest for his role in publishing false and misleading results for the 2015 and 2016 financial years and the first half of 2017. The case includes a fabricated invoice of about 23.5m euros processed in late 2016. La Grange pleaded guilty to fraud in 2024 and is serving an effective five-year sentence; the fine follows a R359m penalty on another former executive earlier this year.",
+   "id": "china-profits-nov-2026",
+   "title": "China's industrial profit growth slows to a three-month low of 4.9% in November",
+   "category": "Mining",
+   "published": "2026-12-27",
+   "summary": "Profits at large Chinese industrial firms rose 4.9% year on year in November, down from 20.1% in October and the weakest since August. Profits for January to November grew 14.8%, led by electronics makers on AI-related demand, while carmakers and furniture producers saw sharp falls on weak domestic demand. Beijing has confirmed a six-month extension of its trade truce with the US.",
    "impact": {
-    "direction": "neutral",
+    "direction": "negative",
     "magnitude": 1,
-    "horizon": "months",
-    "text": "Large personal penalties signal tougher enforcement of reporting standards, modestly supportive of governance confidence in JSE-listed companies."
+    "horizon": "weeks to months",
+    "text": "Weaker Chinese factory profits point to softer demand for iron ore, coal and base metals, a headwind for diversified miners. The trade truce extension limits the downside."
    },
-   "stocks": [],
-   "sources": [
+   "stocks": [
     {
-     "name": "BusinessTech",
-     "url": "https://businesstech.co.za/news/finance/888014/former-top-jse-listed-cfo-fined-r290-6-million-for-fabricating-invoices-and-falsifying-company-results/"
+     "ticker": "KIO",
+     "name": "Kumba Iron Ore",
+     "effect": "watch",
+     "why": "China is the main buyer of its iron ore"
     },
     {
-     "name": "IOL",
-     "url": "https://iol.co.za/business/2026-12-07-former-steinhoff-cfo-fined-r2906-million-by-fsca/"
+     "ticker": "EXX",
+     "name": "Exxaro Resources",
+     "effect": "watch",
+     "why": "Iron ore and coal exposure to Asian demand"
+    },
+    {
+     "ticker": "S32",
+     "name": "South32",
+     "effect": "watch",
+     "why": "Base metals priced off Chinese demand"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Day (Reuters)",
+     "url": "https://www.businessday.co.za/world/2026-12-27-china-industrial-profit-growth-hits-3-month-low/"
     }
    ]
   },
   {
-   "id": "jobs-plan-dec-2026",
-   "title": "Government and business agree sector plans aimed at 225,000 jobs and R74bn of extra GDP by 2030",
-   "category": "Economy",
-   "published": "2026-12-07",
-   "summary": "Government and business leaders have agreed on a set of sector interventions intended to create about 225,000 jobs and add R74bn to GDP by 2030. The plan comes as recent data show weak investment and household consumption, with growth this year expected to struggle to top 1%. Delivery will depend on reforms already under way in energy, logistics and municipal services.",
+   "id": "zeda-bee-deal-dec2026",
+   "title": "Zeda weighs a new empowerment deal to win more state leasing work, saying its shares are undervalued",
+   "category": "Companies",
+   "published": "2026-12-27",
+   "summary": "Zeda, which runs Avis and Budget in Southern Africa, will decide by the end of its 2027 financial year how to rebuild black ownership, which fell from 91% to about 22% after its 2022 unbundling from Barloworld. It is targeting a public-sector leasing market it puts at about R85bn in serviceable full-maintenance leases. The board says the roughly R2.7bn group trades below intrinsic value; the share fell 11% in November after a warning that full-year earnings could fall by up to 20% on weaker used-car sales.",
    "impact": {
-    "direction": "positive",
+    "direction": "mixed",
     "magnitude": 1,
-    "horizon": "years",
-    "text": "Credible follow-through would support SA Inc earnings and the rating outlook, but markets are likely to wait for evidence of implementation."
+    "horizon": "months",
+    "text": "A deal could open a large state leasing market but may dilute existing shareholders. Weak used-car prices remain the near-term earnings headwind."
+   },
+   "stocks": [
+    {
+     "ticker": "ZZD",
+     "name": "Zeda",
+     "effect": "watch",
+     "why": "Empowerment deal could bring dilution and contracts"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Day",
+     "url": "https://www.businessday.co.za/companies/2026-12-27-zeda-weighs-empowerment-deal-to-win-bigger-slice-of-state-leasing/"
+    }
+   ]
+  },
+  {
+   "id": "mall-sales-2026-wrap",
+   "title": "About 25 malls worth R31.6bn changed hands in 2026 as Old Mutual and Liberty exit retail property",
+   "category": "Property",
+   "published": "2026-12-27",
+   "summary": "Roughly 25 retail properties valued at R31.62bn were sold in 2026, led by Old Mutual's 18-property portfolio, including Gateway and Cavendish Square, to Vukile Property Fund. Liberty, part of Standard Bank, is selling its stakes in Sandton City, Nelson Mandela Square and other assets to Pareto for R14.3bn. Vukile's deal is expected to be implemented on 1 April 2027 and Liberty's before 30 June 2027.",
+   "impact": {
+    "direction": "mixed",
+    "magnitude": 1,
+    "horizon": "months",
+    "text": "Consolidation makes Vukile the largest retail-focused REIT and shows prime malls still attract buyers. Insurers gain liquidity, but the higher debt and equity funding needed weighs on buyers while rates stay high."
+   },
+   "stocks": [
+    {
+     "ticker": "VKE",
+     "name": "Vukile Property Fund",
+     "effect": "watch",
+     "why": "Largest deal in its history, funding and integration"
+    },
+    {
+     "ticker": "OMU",
+     "name": "Old Mutual",
+     "effect": "watch",
+     "why": "Frees policyholder capital from direct property"
+    },
+    {
+     "ticker": "SBK",
+     "name": "Standard Bank",
+     "effect": "watch",
+     "why": "Liberty sells flagship Sandton assets"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Daily Investor",
+     "url": "https://dailyinvestor.com/investing/170364/25-malls-sold-in-south-africa-and-end-of-an-era-for-the-magnificent-seven/"
+    },
+    {
+     "name": "Daily Investor",
+     "url": "https://dailyinvestor.com/business/168736/south-african-insurers-are-dumping-shopping-malls-across-the-country/"
+    }
+   ]
+  },
+  {
+   "id": "illicit-cigarettes-sars-dec2026",
+   "title": "Former SARS chief says the 2020 cigarette ban still costs about R15bn a year in lost tax as illicit sales dominate",
+   "category": "Economy",
+   "published": "2026-12-26",
+   "summary": "Former SARS commissioner Edward Kieswetter told the Madlanga Commission that the 2020 lockdown ban on cigarette sales has cost about R15bn in tax revenue each year since. The illicit share of the cigarette market is estimated to have risen from 35% before the ban to as much as 75%. The wider illicit economy is put at 10% to 15% of GDP.",
+   "impact": {
+    "direction": "negative",
+    "magnitude": 1,
+    "horizon": "months to years",
+    "text": "Lost excise revenue adds to fiscal pressure ahead of the February budget, and illicit trade erodes legal tobacco volumes. Earlier this month BAT ended production at its Heidelberg plant."
+   },
+   "stocks": [
+    {
+     "ticker": "BTI",
+     "name": "British American Tobacco",
+     "effect": "watch",
+     "why": "Illicit trade erodes legal SA volumes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Daily Investor",
+     "url": "https://dailyinvestor.com/south-africa/169167/one-decision-has-cost-south-africa-r15-billion-each-year-since-2020/"
+    }
+   ]
+  },
+  {
+   "id": "nsfas-shortfall-dec2026",
+   "title": "NSFAS funding gap widens to R13.3bn, adding to spending pressure before the February budget",
+   "category": "Economy",
+   "published": "2026-12-25",
+   "summary": "The Parliamentary Budget Office puts the student funding scheme's gap at R13.3bn in 2026, up from R2.4bn in 2024, as the cost of funding students rose to R54.3bn against an allocation of R41bn. NSFAS postponed its final payment to universities for the year, and outstanding 2026 tuition fees exceed R9.5bn. The department has warned Parliament that access could be affected in 2027.",
+   "impact": {
+    "direction": "negative",
+    "magnitude": 1,
+    "horizon": "months",
+    "text": "Another call on the fiscus raises the risk of reprioritised spending or higher borrowing, a mild headwind for SA bonds ahead of the budget."
    },
    "stocks": [],
    "sources": [
     {
      "name": "Daily Investor",
-     "url": "https://dailyinvestor.com/investing/168546/herman-mashabas-100-day-plan-for-johannesburg-and-trump-demands-giant-interest-rate-cut/"
+     "url": "https://dailyinvestor.com/south-africa/169677/south-africas-state-run-student-fund-falls-r13-3-billion-short-and-taxpayers-must-pay-the-price/"
+    }
+   ]
+  },
+  {
+   "id": "january-petrol-rise-dec2026",
+   "title": "Petrol points to a small increase in January as the weaker rand erodes savings, while diesel is still set to fall by more than R1 a litre",
+   "category": "Energy",
+   "published": "2026-12-25",
+   "summary": "Central Energy Fund data to the end of last week point to petrol 95 rising by about 2c a litre and petrol 93 by about 11c on 6 January, once the last R1 of temporary fuel levy relief is reversed. Diesel is still set to fall by about R1.17 to R1.46 a litre after R1.50 of levy relief returns. A weaker rand, which neared R17.90 last week, has eroded most of the petrol saving that earlier data implied.",
+   "impact": {
+    "direction": "mixed",
+    "magnitude": 1,
+    "horizon": "1 month",
+    "text": "Flat to slightly higher petrol keeps transport inflation sticky and offers consumers no relief, while the diesel cut is a tailwind for logistics, mining and farming costs."
+   },
+   "stocks": [
+    {
+     "ticker": "SOL",
+     "name": "Sasol",
+     "effect": "watch",
+     "why": "Fuel price changes affect retail margins"
+    },
+    {
+     "ticker": "SHP",
+     "name": "Shoprite",
+     "effect": "watch",
+     "why": "Diesel cut eases distribution costs"
+    },
+    {
+     "ticker": "SPP",
+     "name": "Spar",
+     "effect": "watch",
+     "why": "Fuel costs feed into consumer spending"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BusinessTech",
+     "url": "https://businesstech.co.za/news/energy/889368/bad-news-for-petrol-prices-in-south-africa-in-january/"
+    },
+    {
+     "name": "TimesLIVE",
+     "url": "https://www.timeslive.co.za/motoring/2026-12-21-petrol-set-for-small-january-cut-diesel-drivers-to-score/"
+    }
+   ]
+  },
+  {
+   "id": "nersa-trading-rules-dec2026",
+   "title": "Nersa approves electricity trading rules, setting a path towards retail competition",
+   "category": "Energy",
+   "published": "2026-12-24",
+   "summary": "The energy regulator has approved the Rules on Electricity Trading, which set out how licensed traders, generators above 100kW and network operators take part in the bilateral electricity market. The rules aim to separate trading from network operations and include a roadmap to full retail competition, with trader participation tied to the launch of the wholesale market. The final text has not yet been published.",
+   "impact": {
+    "direction": "positive",
+    "magnitude": 1,
+    "horizon": "months to years",
+    "text": "Clearer rules support private power deals and wheeling, which can lower energy costs for large users over time. Implementation depends on the wholesale market going live."
+   },
+   "stocks": [
+    {
+     "ticker": "DSY",
+     "name": "Discovery",
+     "effect": "watch",
+     "why": "Discovery Green trades electricity to members"
+    },
+    {
+     "ticker": "SOL",
+     "name": "Sasol",
+     "effect": "watch",
+     "why": "Large buyer of renewable power deals"
+    }
+   ],
+   "sources": [
+    {
+     "name": "IOL",
+     "url": "https://iol.co.za/news/south-africa/2026-12-24-nersa-approves-new-rules-as-south-africa-opens-electricity-market-to-competition/"
+    },
+    {
+     "name": "TechCentral",
+     "url": "https://techcentral.co.za/nersa-electricity-trading-rules-approved-unpublished/289845/"
+    }
+   ]
+  },
+  {
+   "id": "gold-weakest-year-2026",
+   "title": "Gold heads for its weakest year since 2013, down about 16% as US hikes and 5% yields weigh",
+   "category": "Mining",
+   "published": "2026-12-24",
+   "summary": "Gold traded near $3,648 an ounce on Christmas Eve, about 15.5% to 16.5% lower for the year and on course for its worst year since 2013. Silver is down about 40%. Two US rate hikes, futures pricing about an 83% chance of another in January and 10-year Treasury yields near 5.03% have reduced the appeal of bullion, and UBS cut its year-end forecast in early December.",
+   "impact": {
+    "direction": "negative",
+    "magnitude": 2,
+    "horizon": "weeks to months",
+    "text": "A falling gold price squeezes margins and cash flow at SA gold miners and removes support for the rand. A dovish surprise in Wednesday's Fed minutes would be the main upside risk."
+   },
+   "stocks": [
+    {
+     "ticker": "GFI",
+     "name": "Gold Fields",
+     "effect": "down",
+     "why": "Margins fall with the dollar gold price"
+    },
+    {
+     "ticker": "HAR",
+     "name": "Harmony Gold",
+     "effect": "down",
+     "why": "Higher-cost producer, sensitive to gold"
+    },
+    {
+     "ticker": "ANG",
+     "name": "AngloGold Ashanti",
+     "effect": "watch",
+     "why": "Gold price and US rate expectations"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Kalkine Media",
+     "url": "https://www.kalkine.com/news/general-news/is-gold-heading-for-its-weakest-year-in-over-a-decade-down-about-16-in-2026"
+    }
+   ]
+  },
+  {
+   "id": "agoa-deadline-dec2026",
+   "title": "South Africa's AGOA duty-free access ends on Friday, with no deal after Washington's late demands on poultry and pork",
+   "category": "Politics",
+   "published": "2026-12-17",
+   "summary": "The US suspension of South Africa from the African Growth and Opportunity Act takes effect on 1 January, after a 60-day notice issued on 2 November. Trade minister Parks Tau said on 8 December that a fresh US letter listed outstanding issues, which Daily Maverick reports centre on poultry and pork access. Pretoria has ruled out using ambassador Roelf Meyer's unmandated proposal on critical minerals and US gas purchases as a basis for talks, and MPs have called for his recall; AGOA exports were about $1.7bn in 2025, roughly 1% of total exports.",
+   "impact": {
+    "direction": "negative",
+    "magnitude": 1,
+    "horizon": "3-12 months",
+    "text": "The direct macro effect is small, but exporters of vehicles, citrus and wine face higher US duties, and strained relations remain a risk to investor sentiment towards South Africa."
+   },
+   "stocks": [],
+   "sources": [
+    {
+     "name": "Daily Maverick",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-12-sas-agoa-standoff-circles-back-to-obama-era-chicken-and-pork-dispute/"
+    },
+    {
+     "name": "MiningMX",
+     "url": "https://miningmx.com/2026-12-17-sa-rules-out-critical-minerals-proposal-in-us-trade-talks"
+    },
+    {
+     "name": "EWN",
+     "url": "https://www.ewn.co.za/2026/12/17/mps-demand-recall-of-us-ambassador-roelf-meyer-over-unmandated-minerals-offer"
+    }
+   ]
+  },
+  {
+   "id": "oil-annual-gain-2026",
+   "title": "Brent ends a shortened week near $91 and heads for a gain of about 48% in 2026, even as recovering Gulf exports feed talk of a 2027 surplus",
+   "category": "Energy",
+   "published": "2026-12-24",
+   "summary": "Oil steadied on Christmas Eve after US President Donald Trump played down the prospect of further strikes on Iran, leaving Brent about 0.9% higher for the holiday-shortened week after a fall of more than 3% on 23 December. Brent is on track for an annual gain of about 48% and WTI about 40%. Middle East Gulf exports have nearly recovered to pre-war levels and US crude stocks rose unexpectedly, while attacks on shipping around Hormuz and on Saudi energy sites keep supply risks alive.",
+   "impact": {
+    "direction": "mixed",
+    "magnitude": 2,
+    "horizon": "1-3 months",
+    "text": "Oil near $90 keeps fuel recoveries thin and inflation sticky in South Africa, but a 2027 surplus would ease pressure on the rand, the fuel price and interest rates; Sasol gains from higher prices in the meantime."
+   },
+   "stocks": [
+    {
+     "ticker": "SOL",
+     "name": "Sasol",
+     "effect": "watch",
+     "why": "Fuel and chemicals earnings track oil prices"
+    },
+    {
+     "ticker": "TFG",
+     "name": "TFG",
+     "effect": "watch",
+     "why": "Consumer budgets squeezed while fuel stays high"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Khaleej Times (Reuters)",
+     "url": "https://www.khaleejtimes.com/business/oil-slips-as-trump-eases-iran-fears-but-set-for-big-annual-gain"
+    },
+    {
+     "name": "Nation Thailand",
+     "url": "https://www.nationthailand.com/news/world/40075037"
     }
    ]
   }
@@ -576,8 +614,8 @@
    "call": "November 2026 headline CPI is 5.2% or lower",
    "probability": 60,
    "rationale": "Temporary fuel levy relief took effect in November, which should restrain transport costs after October's 5.2%. A weaker rand and food prices are the upside risks.",
-   "status": "open",
-   "result": ""
+   "status": "miss",
+   "result": "Stats SA reported November 2026 headline CPI at 5.4% year on year, above the 5.2% threshold (EWN, 15 December)."
   },
   {
    "id": "c-pmi-dec",
@@ -616,50 +654,80 @@
    "call": "Stats SA October retail sales grow 2.0% or more year on year",
    "probability": 60,
    "rationale": "Forecasts sit near 2.3% after September's 2.4%, helped by fuel levy relief and steady real incomes. Weak confidence and port disruptions to stock are the downside risks.",
+   "status": "hit",
+   "result": "Stats SA reported October retail sales growth of 2.1% year on year, above the 2.0% threshold (Business Day)."
+  },
+  {
+   "id": "c-ppi-nov",
+   "made": "2026-12-15",
+   "due": "2026-12-17",
+   "call": "Stats SA November producer inflation (PPI) is 8.1% or lower year on year",
+   "probability": 55,
+   "rationale": "The Reuters poll expects PPI to hold at 8.1%, and lower oil prices in November help. A weaker rand and higher food costs are the upside risks.",
+   "status": "hit",
+   "result": "Stats SA reported November PPI at 7.9% year on year, below the 8.1% threshold (Reuters via CNBC Africa, 17 December)."
+  },
+  {
+   "id": "c-cpi-dec",
+   "made": "2026-12-15",
+   "due": "2027-01-20",
+   "call": "December 2026 headline CPI is 5.0% or lower year on year",
+   "probability": 55,
+   "rationale": "The Reserve Bank projected inflation peaking at 5.4% in November and easing to 5.0% in December, and PSG expects a slowdown. A weaker rand and sticky core inflation of 4.3% are the risks.",
+   "status": "open",
+   "result": ""
+  },
+  {
+   "id": "c-diesel-jan",
+   "made": "2026-12-17",
+   "due": "2027-01-06",
+   "call": "Inland wholesale diesel (0.05% sulphur) price falls on 6 January 2027",
+   "probability": 70,
+   "rationale": "CEF data to 14 December implied a diesel cut of about R1.21 to R1.52 even after the levy relief is reversed. Brent's rebound towards $88 and a weak rand could erode it, but would need to wipe out more than R1.20 a litre.",
    "status": "open",
    "result": ""
   }
  ],
  "calendar": [
   {
-   "date": "2026-12-09",
-   "event": "Stats SA October retail sales; US Federal Reserve rate decision",
-   "why": "Nedbank expects retail sales growth of about 2% after September's 2.4%; markets price about a 95% chance of a 25 bp Fed hike, decision at about 21:00 SAST"
+   "date": "2026-12-28",
+   "event": "JSE and local currency desks reopen after the Christmas and Day of Goodwill holidays",
+   "why": "First full local session since Thursday's half day; thin year-end liquidity can exaggerate moves"
   },
   {
-   "date": "2026-12-10",
-   "event": "Stats SA October mining and manufacturing output; FNB/BER consumer confidence, Q4; US November CPI",
-   "why": "Nedbank expects mining down about 6% and manufacturing about 3% year on year; consumer confidence was -13 in Q3"
+   "date": "2026-12-30",
+   "event": "US Federal Reserve minutes of the 8 to 9 December meeting",
+   "why": "Markets price at least two US hikes in 2027, starting in January; the tone will steer the dollar, gold and the rand"
   },
   {
-   "date": "2026-12-11",
-   "event": "Fitch sovereign rating update (likely after hours); Origin Enterprises lists on the JSE",
-   "why": "Fitch upgraded South Africa in June and S&P upgraded on 27 November; Origin's listing is valued at about R3.1bn"
-  },
-  {
-   "date": "2026-12-15",
-   "event": "Stats SA November CPI; SARB Quarterly Bulletin",
-   "why": "Inflation test for the January rate decision"
+   "date": "2026-12-31",
+   "event": "SARB selected monthly data for November, including money supply and credit",
+   "why": "Nedbank expects private credit growth of about 5.5%, down from 5.6%"
   },
   {
    "date": "2027-01-01",
-   "event": "South Africa's AGOA eligibility ends",
-   "why": "Exports to the US lose duty-free access, a headwind for autos, citrus and wine"
+   "event": "US suspension of South Africa from AGOA takes effect",
+   "why": "About $1.7bn of exports lose duty-free access, a headwind for autos, citrus and wine"
+  },
+  {
+   "date": "2027-01-05",
+   "event": "Absa manufacturing PMI for December",
+   "why": "November fell to 46.6; a reading below 50 would confirm factory weakness into 2027"
   },
   {
    "date": "2027-01-06",
-   "event": "January fuel price adjustment; full fuel levy returns",
-   "why": "Early CEF data point to a cut of about R2.22 a litre for inland petrol 95 after the levy's return"
+   "event": "January fuel price adjustment; final fuel levy relief reversed; Spar EGM on board nominees",
+   "why": "Latest data point to petrol rising about 2c to 11c and diesel falling more than R1 a litre"
   },
   {
    "date": "2027-01-20",
    "event": "Stats SA December CPI",
-   "why": "Last inflation print before the MPC"
+   "why": "Last inflation print before the rate decision; the Reserve Bank projected 5.0%"
   },
   {
    "date": "2027-01-28",
    "event": "SARB MPC decision",
-   "why": "Hold or hike after a 4-3 split in November"
+   "why": "Hold or hike after a 4-3 split in November; the Fed decides a day earlier"
   }
  ]
 }
