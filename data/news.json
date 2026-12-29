@@ -1,33 +1,40 @@
 {
  "schema": 1,
  "edition": {
-  "issued": "2026-12-28T20:05:00+02:00",
-  "label": "Monday evening edition",
-  "next": "2026-12-29T06:47:00+02:00"
+  "issued": "2026-12-29T07:00:27+02:00",
+  "label": "Tuesday morning edition",
+  "next": "2026-12-29T19:47:00+02:00"
  },
  "lead": {
-  "title": "The rand slides to a 16-month low near R17.85 as the US strike on Cuba and bets on a January Fed hike lift the dollar, while gold drops more than 1% and Asian tech shares slip on a US chip export bill",
-  "dek": "The rand touched about R17.90 in early trade, its weakest since late August 2025, before settling near R17.85 in the afternoon, and the 2035 bond yield held near 8.49% in thin year-end trade. Wednesday's Fed minutes, Thursday's trade and credit data and Friday's end of AGOA preferences are the next tests for SA assets."
+  "title": "The rand holds near a 16-month low around R17.86 as Cuba cuts ties with Washington and markets brace for Wednesday's Fed minutes, while gold steadies just above $3,600 and Asian shares bounce",
+  "dek": "The rand started Tuesday about 0.1% weaker near R17.86 per dollar after touching about R17.90 on Monday, and the 2035 bond yield sat near 8.49% in thin year-end trade. At home, Anglo American's Los Bronces copper mine looks set to stay shut until mid-January, and Spar has ruled out asking shareholders for cash to cut its R5.1bn debt."
  },
  "mood": {
-  "score": 36,
+  "score": 37,
   "label": "Cautious",
-  "why": "A diesel cut of more than R1 a litre next week, Eskom's best festive-season plant availability in six years and steady SA bond yields offer some support. A rand at a 16-month low, gold down about 17% in 2026, an 85% priced chance of a January US hike and the end of AGOA preferences on Friday keep the mood guarded."
+  "why": "Asian shares recovered on hopes the Cuba crisis stays contained, gold stopped falling and diesel looks set to drop by more than R1 a litre on 6 January. A rand near its weakest since August 2025, a US 10-year yield above 5%, priced odds of more US hikes and the end of AGOA preferences on Friday keep SA assets on the back foot."
  },
  "market": [
   {
    "name": "USD/ZAR",
-   "value": "17.85",
-   "change": "-0.7% (rand)",
+   "value": "17.86",
+   "change": "-0.1% (rand)",
    "dir": "down",
-   "note": "Mon 28 Dec afternoon (Trading Economics, 17.8527); touched about R17.90 in early trade, weakest since late August 2025 (The National). A lower number means a stronger rand"
+   "note": "Early Tue 29 Dec (Trading Economics, 17.857); touched about R17.90 on Mon 28 Dec, its weakest since August 2025. A lower number means a stronger rand"
   },
   {
    "name": "EUR/ZAR",
-   "value": "19.01",
-   "change": "",
+   "value": "19.04",
+   "change": "0.0%",
    "dir": "flat",
-   "note": "Early Mon 28 Dec (The National); R19.00 in Daily Investor's morning report"
+   "note": "Early Tue 29 Dec (Trading Economics)"
+  },
+  {
+   "name": "GBP/ZAR",
+   "value": "22.84",
+   "change": "-0.7% (rand)",
+   "dir": "down",
+   "note": "Mon 28 Dec (Trading Economics)"
   },
   {
    "name": "JSE Top 40",
@@ -41,7 +48,7 @@
    "value": "111,711",
    "change": "+0.72%",
    "dir": "up",
-   "note": "Close of Thu 24 Dec (carried; The National and Daily Investor confirm the level trading resumed from on Mon 28 Dec)"
+   "note": "Close of Thu 24 Dec (carried; Daily Investor and The National confirm the level trading resumed from on Mon 28 Dec)"
   },
   {
    "name": "R2035 bond",
@@ -52,31 +59,24 @@
   },
   {
    "name": "Gold",
-   "value": "$3,594",
-   "change": "-1%",
-   "dir": "down",
-   "note": "Spot, Mon 28 Dec midday SA time (The National); February futures at $3,598.50, down 1.3%, at 09:55 New York time (Yahoo Finance)"
-  },
-  {
-   "name": "Platinum",
-   "value": "$1,380",
-   "change": "0.0%",
-   "dir": "flat",
-   "note": "Spot, 02:33 GMT Mon 28 Dec (Reuters via Business Recorder)"
+   "value": "$3,602",
+   "change": "+0.3%",
+   "dir": "up",
+   "note": "Spot, Asian trade Tue 29 Dec (Reuters via Business Standard), after a drop of about 1% on Mon 28 Dec"
   },
   {
    "name": "Brent oil",
-   "value": "$90.63",
-   "change": "-0.19%",
+   "value": "$90.15",
+   "change": "0.0%",
    "dir": "flat",
-   "note": "11:09 GMT Mon 28 Dec (Reuters via Business Recorder), after a brief spike of about $1 on the Cuba strike"
+   "note": "Asian trade Tue 29 Dec (Reuters via Business Standard); two more tankers were struck near Hormuz"
   },
   {
    "name": "US 10-year yield",
-   "value": "5.02%",
+   "value": "5.03%",
    "change": "",
    "dir": "flat",
-   "note": "Around the US open Mon 28 Dec (Yahoo Finance); CME FedWatch puts the chance of a January US hike at about 85%"
+   "note": "Asian trade Tue 29 Dec, slightly lower (Reuters via Business Standard); money markets price at least two more US hikes in 2027"
   },
   {
    "name": "Repo rate",
@@ -90,37 +90,37 @@
   {
    "name": "SA bonds",
    "tilt": -1,
-   "why": "The 2035 yield is steady near 8.49%, but a rand at a 16-month low, US yields near 5% and an 85% priced chance of a January US hike keep pressure on SA debt."
+   "why": "The 2035 yield is steady near 8.49%, but a rand near a 16-month low and US 10-year yields above 5% keep pressure on SA debt into the Fed minutes."
   },
   {
    "name": "Banks",
    "tilt": 0,
-   "why": "Credit growth near 5.5% and higher-for-longer rates cap lending, while fast growth in digital payments supports fee income."
+   "why": "Credit growth near 5.5% and higher-for-longer rates cap lending, while municipal revenue drives and steady arrears keep credit quality stable."
   },
   {
    "name": "Listed property",
    "tilt": -1,
-   "why": "Higher-for-longer rates and electricity increases weigh on landlords, though analysts expect a gradual housing recovery in 2027."
+   "why": "Shopping centre rents and trading densities are growing slower than inflation, and the rent-to-sales ratio is creeping up."
   },
   {
    "name": "Gold & PGM miners",
    "tilt": -1,
-   "why": "Gold fell more than 1% to about $3,594 on US hike bets and is down about 17% in 2026, while platinum is stuck near $1,380; a weaker rand only partly cushions rand margins."
+   "why": "Gold steadied just above $3,600 but is far below its January peak, and Coronation calls precious-metal shares fully priced; the weak rand only partly cushions margins."
   },
   {
    "name": "Diversified & base metal miners",
    "tilt": -1,
-   "why": "Anglo American's Los Bronces copper mine may stay shut until mid to late January and Asian markets are cooling on chip-trade tensions."
+   "why": "Los Bronces copper output stays offline until at least mid-January and Anglo faces a criminal complaint and relief costs in Chile."
   },
   {
    "name": "Energy & chemicals",
    "tilt": 0,
-   "why": "Brent near $91 with continued Hormuz tanker attacks supports Sasol's rand revenue, but talk of a 2027 surplus caps the upside."
+   "why": "Brent near $90 with continued tanker attacks near Hormuz supports Sasol's rand revenue, but a strong dollar and hike bets cap commodity demand."
   },
   {
    "name": "Food & general retail",
    "tilt": -1,
-   "why": "A rand at a 16-month low raises import costs and petrol looks set to edge higher in January as fuel levy relief ends."
+   "why": "A weak rand lifts import costs, petrol looks set to edge higher in January and shoppers are spending cautiously, as Spar's debt focus shows."
   },
   {
    "name": "Exporters to the US (autos, citrus, wine)",
@@ -130,57 +130,51 @@
   {
    "name": "Logistics & transport",
    "tilt": 1,
-   "why": "Diesel looks set to fall by more than R1 a litre on 6 January even after levy relief ends, easing fleet costs."
+   "why": "Diesel looks set to fall by more than R1 a litre on 6 January and Transnet coal rail volumes rose 7.9% in the half year."
   },
   {
    "name": "Technology & media",
    "tilt": -1,
-   "why": "A US chip export bill that becomes law on Friday hit Asian tech shares, a headwind for Naspers and Prosus through their Tencent stake."
+   "why": "The US AI chip export bill is set to become law, a headwind for Naspers and Prosus through Tencent, though MTN gains extra spectrum in Nigeria."
   }
  ],
  "stories": [
   {
-   "id": "us-cuba-strike-rand-dec28-2026",
-   "title": "Rand hits a 16-month low near R17.90 after the US strike on Cuba lifts the dollar",
+   "id": "rand-16-month-low-holds-dec29-2026",
+   "title": "Rand stays near its weakest level since August 2025 at about R17.86 as the dollar holds firm before the Fed minutes",
    "category": "Markets",
-   "published": "2026-12-28",
-   "summary": "The rand weakened to about R17.90 to the dollar in early trade on Monday, its weakest level since late August 2025, as investors moved to the dollar after US strikes on military sites in Cuba. It settled near R17.85 in the afternoon, about 0.7% weaker on the day, against R16.56 at the end of 2025. Analysts said currency moves are still driven mainly by differing interest rate paths, while Coronation's CEO argued that SA shares outside precious metals look attractively valued.",
+   "published": "2026-12-29",
+   "summary": "The rand traded near R17.86 per dollar early on Tuesday, about 0.1% weaker on the day, after touching roughly R17.90 on Monday as the US strike on Cuba and bets on more US rate increases lifted the dollar. The dollar index is up about 8% in 2026, and the benchmark 2035 bond yield sat near 8.49% in thin holiday trade. Minutes of the Fed's December meeting are due on Wednesday.",
    "impact": {
     "direction": "negative",
     "magnitude": 2,
     "horizon": "days to weeks",
-    "text": "A weaker rand lifts import and fuel costs and weighs on rate-sensitive shares, while offshore earners gain in rand terms."
+    "text": "A weaker rand raises import and fuel costs and works against the 2026 year-end rand and bond calls, but lifts the rand value of dollar earnings for exporters and rand hedges."
    },
    "stocks": [
     {
      "ticker": "CFR",
      "name": "Richemont",
      "effect": "up",
-     "why": "Offshore earnings worth more in rand"
+     "why": "Rand hedge with mostly offshore earnings"
     },
     {
      "ticker": "BTI",
      "name": "British American Tobacco",
      "effect": "up",
-     "why": "Rand hedge with mostly offshore income"
+     "why": "Dollar and sterling earnings gain in rand terms"
     },
     {
      "ticker": "SHP",
      "name": "Shoprite",
      "effect": "watch",
-     "why": "Imported goods and fuel costs rise with a weaker rand"
-    },
-    {
-     "ticker": "MRP",
-     "name": "Mr Price",
-     "effect": "down",
-     "why": "Imported clothing becomes more expensive"
+     "why": "Imported goods cost more with a weaker rand"
     }
    ],
    "sources": [
     {
-     "name": "The National",
-     "url": "https://thenational.co.za/news/2026-12-28-rand-hits-2026-low-as-us-strikes-on-cuba-rattle-markets/"
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/south-africa/currency"
     },
     {
      "name": "Maaal (Reuters)",
@@ -189,135 +183,215 @@
    ]
   },
   {
-   "id": "gold-fed-hike-bets-dec28-2026",
-   "title": "Gold falls more than 1% to below $3,600 as an 85% chance of a January US hike outweighs haven demand",
-   "category": "Mining",
-   "published": "2026-12-28",
-   "summary": "Gold futures fell about 1.3% to near $3,598 by mid-morning in New York on Monday, and spot gold traded around $3,594, even after the US strike on Cuba. Traders see an 85% chance of a US rate hike in January, and a firmer dollar and higher yields reduce the appeal of metal that pays no interest. Silver fell about 1.2%, platinum was steady near $1,380 and palladium slipped 0.3%; gold is down about 17% in 2026.",
+   "id": "cuba-cuts-ties-un-meeting-dec29-2026",
+   "title": "Cuba cuts diplomatic ties with the US after the Havana strikes as the UN Security Council meets on Tuesday",
+   "category": "Politics",
+   "published": "2026-12-29",
+   "summary": "Cuba has broken off diplomatic relations with the US and suspended the return of migrants after US warplanes struck military sites in Havana early on Monday. The UN Security Council meets on 29 December and US lawmakers are questioning the legal basis for the strikes. South Africa's foreign ministry has said force without Security Council backing or a valid self-defence claim amounts to aggression. Asian markets rose on Tuesday because Cuba had not retaliated.",
    "impact": {
     "direction": "negative",
-    "magnitude": 2,
-    "horizon": "weeks",
-    "text": "Lower dollar gold prices squeeze margins for JSE gold miners, partly offset by the weaker rand."
-   },
-   "stocks": [
-    {
-     "ticker": "GFI",
-     "name": "Gold Fields",
-     "effect": "down",
-     "why": "Lower gold price trims margins"
-    },
-    {
-     "ticker": "HAR",
-     "name": "Harmony Gold",
-     "effect": "down",
-     "why": "High-cost SA output most exposed to price"
-    },
-    {
-     "ticker": "ANG",
-     "name": "AngloGold Ashanti",
-     "effect": "down",
-     "why": "Earnings closely tied to the gold price"
-    },
-    {
-     "ticker": "IMP",
-     "name": "Impala Platinum",
-     "effect": "watch",
-     "why": "Platinum flat near $1,380, weaker rand helps"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-monday-december-28-2026-gold-prices-down-significantly-following-airstrikes-on-cuba-145844423.html"
-    },
-    {
-     "name": "Business Recorder (Reuters)",
-     "url": "https://www.brecorder.com/news/40455588/gold-slips-as-firm-dollar-fed-rate-hike-bets-weigh"
-    }
-   ]
-  },
-  {
-   "id": "us-chip-bill-tech-selloff-dec28-2026",
-   "title": "US chip export bill set to become law on Friday, knocking Asian tech shares and US chipmakers",
-   "category": "Technology",
-   "published": "2026-12-28",
-   "summary": "President Trump said he would not sign a bill tightening export controls on advanced chips, but it passed both houses of Congress and becomes law on Friday regardless, drawing protests from Beijing. Hong Kong's Hang Seng fell 1.4% and South Korea's Kospi 2.1% on Monday, while Nvidia and AMD each lost more than 2% at the US open. Wall Street opened lower, with the S&P 500 down about 0.5%.",
-   "impact": {
-    "direction": "negative",
-    "magnitude": 2,
-    "horizon": "weeks to months",
-    "text": "Weaker Hong Kong tech shares and US-China trade friction weigh on Naspers and Prosus, the JSE's biggest Tencent proxies."
-   },
-   "stocks": [
-    {
-     "ticker": "NPN",
-     "name": "Naspers",
-     "effect": "down",
-     "why": "Tencent stake tracks Hong Kong tech sentiment"
-    },
-    {
-     "ticker": "PRX",
-     "name": "Prosus",
-     "effect": "down",
-     "why": "Value tied to Tencent shares"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/articles/wall-street-slips-dollar-rises-144540292.html"
-    }
-   ]
-  },
-  {
-   "id": "oil-hormuz-cuba-dec28-2026",
-   "title": "Brent holds near $90.60 as the Cuba spike fades and tanker attacks near Hormuz continue",
-   "category": "Energy",
-   "published": "2026-12-28",
-   "summary": "Brent briefly rose about $1 after the US strike on Cuba but was near $90.63 by midday London time, little changed, after the US said it was not planning further attacks. Analysts noted Cuba is a net oil importer, so supply is unaffected, while tanker strikes near the Strait of Hormuz and Iran's refusal to talk without sanctions relief keep a risk premium in place.",
-   "impact": {
-    "direction": "mixed",
     "magnitude": 1,
-    "horizon": "weeks",
-    "text": "Oil near $91 supports Sasol's revenue but, with a weak rand, limits further fuel price relief."
+    "horizon": "days",
+    "text": "Further escalation would support the dollar and oil and weigh on the rand, while a contained dispute lets attention return to US rates; SA's stance adds to strains with Washington as AGOA access ends."
    },
    "stocks": [
     {
      "ticker": "SOL",
      "name": "Sasol",
      "effect": "watch",
-     "why": "Rand oil price supports fuels revenue"
+     "why": "Oil price swings on geopolitical risk"
+    },
+    {
+     "ticker": "GFI",
+     "name": "Gold Fields",
+     "effect": "watch",
+     "why": "Haven demand versus a firmer dollar"
     }
    ],
    "sources": [
     {
-     "name": "Business Recorder (Reuters)",
-     "url": "https://www.brecorder.com/news/40455589/oil-futures-stabilise-after-spike-from-us-strike-on-cuba"
+     "name": "The National",
+     "url": "https://thenational.co.za/news/2026-12-29-cuba-crisis-deepens-as-trump-faces-growing-scrutiny/"
+    },
+    {
+     "name": "Business Standard (Reuters)",
+     "url": "https://www.business-standard.com/amp/markets/news/asian-shares-edge-higher-as-traders-assess-cuba-strike-china-ai-chip-curbs-126122900049_1.html"
+    }
+   ]
+  },
+  {
+   "id": "us-chip-bill-tech-selloff-dec28-2026",
+   "title": "Trump lets the US AI chip export bill become law, but Asian shares recover on Tuesday",
+   "category": "Technology",
+   "published": "2026-12-29",
+   "summary": "President Trump said he would let a bill restricting China's access to advanced AI chips become law while warning it would hurt relations with Beijing. Asian tech and chip shares fell on Monday, but on Tuesday Japan's Nikkei rose 0.8% and South Korean shares 1.1% as the Cuba crisis appeared contained. US tech stocks remained cautious, with Nasdaq futures flat.",
+   "impact": {
+    "direction": "negative",
+    "magnitude": 2,
+    "horizon": "weeks to months",
+    "text": "Tighter curbs on Chinese AI chip access are a headwind for Tencent, the bulk of Naspers and Prosus value, and add to US-China trade tension that weighs on commodity demand."
+   },
+   "stocks": [
+    {
+     "ticker": "NPN",
+     "name": "Naspers",
+     "effect": "down",
+     "why": "Tencent exposure to chip curbs"
+    },
+    {
+     "ticker": "PRX",
+     "name": "Prosus",
+     "effect": "down",
+     "why": "Tencent is its largest asset"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Standard (Reuters)",
+     "url": "https://www.business-standard.com/amp/markets/news/asian-shares-edge-higher-as-traders-assess-cuba-strike-china-ai-chip-curbs-126122900049_1.html"
+    },
+    {
+     "name": "Daily Investor",
+     "url": "https://dailyinvestor.com/investing/170375/trumps-world-war-iii-warning-and-coronations-bet-on-local-equities/"
+    }
+   ]
+  },
+  {
+   "id": "gold-steadies-3600-dec29-2026",
+   "title": "Gold edges back above $3,600 after Monday's 1% drop, but expected US rate hikes cap the rebound",
+   "category": "Mining",
+   "published": "2026-12-29",
+   "summary": "Spot gold rose about 0.3% to near $3,602 an ounce in Asian trade on Tuesday after falling roughly 1% on Monday. Traders price more than an 80% chance of a quarter-point US hike in January and about 60% for another in March, which keeps the 10-year Treasury yield above 5% and limits demand for non-yielding metals. Gold is more than 30% below its January peak.",
+   "impact": {
+    "direction": "mixed",
+    "magnitude": 2,
+    "horizon": "weeks",
+    "text": "A pause in the slide helps gold miners after a weak year, but higher US yields remain a headwind; the weak rand partly cushions rand gold prices."
+   },
+   "stocks": [
+    {
+     "ticker": "GFI",
+     "name": "Gold Fields",
+     "effect": "watch",
+     "why": "Earnings track the dollar gold price"
+    },
+    {
+     "ticker": "HAR",
+     "name": "Harmony Gold",
+     "effect": "watch",
+     "why": "Rand-based miner sensitive to the gold price"
+    },
+    {
+     "ticker": "ANG",
+     "name": "AngloGold Ashanti",
+     "effect": "watch",
+     "why": "Large gold producer facing a capped rebound"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Standard (Reuters)",
+     "url": "https://www.business-standard.com/amp/markets/news/asian-shares-edge-higher-as-traders-assess-cuba-strike-china-ai-chip-curbs-126122900049_1.html"
+    },
+    {
+     "name": "TMGM",
+     "url": "https://www.tmgm.com/en/analysis/market-news/article/gold-advances-beyond-3-600-on-softer-usd-fed-hike-bets-to-curb-gains-202612290150"
+    }
+   ]
+  },
+  {
+   "id": "anglo-los-bronces-relief-dec28-2026",
+   "title": "Anglo American sets up urgent relief after the Los Bronces spill as the copper mine looks set to stay shut until mid-January",
+   "category": "Mining",
+   "published": "2026-12-28",
+   "summary": "Anglo American agreed with Chile's mining minister to create a mechanism for urgent relief to people, farms and small businesses affected by discharges from Los Bronces into a river that supplies Santiago. Operations are suspended for 15 business days from 24 December, and a Chilean environmental court reportedly extended the shutdown to 15 January. Chile's government has filed a criminal complaint against company executives, and Anglo shares fell about 1.4% to R717 around midday on Monday.",
+   "impact": {
+    "direction": "negative",
+    "magnitude": 2,
+    "horizon": "weeks to months",
+    "text": "Lost copper output from a mine that produced 137,000 tonnes in the first nine months of 2026, plus relief and legal costs, weighs on Anglo's 2027 earnings outlook."
+   },
+   "stocks": [
+    {
+     "ticker": "AGL",
+     "name": "Anglo American",
+     "effect": "down",
+     "why": "Copper output halted, relief and legal costs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Day",
+     "url": "https://www.businessday.co.za/companies/company-strategy/2026-12-28-anglo-american-to-disburse-relief-after-los-bronces-spill/"
+    },
+    {
+     "name": "Anglo American",
+     "url": "https://www.angloamerican.com/media/press-releases/2026/24-12-2026"
+    },
+    {
+     "name": "Business Day",
+     "url": "https://www.businessday.co.za/companies/earnings/2026-12-24-anglo-extends-suspension-of-los-bronces-copper-mine-operations/"
+    }
+   ]
+  },
+  {
+   "id": "spar-no-rights-issue-dec28-2026",
+   "title": "Spar CEO rules out a rights issue and says its R5.1bn debt will be cut from operating cash",
+   "category": "Retail",
+   "published": "2026-12-28",
+   "summary": "Spar Group CEO Reeza Isaacs said the retailer will reduce its R5.1bn debt from operations rather than by raising new equity. A sale and leaseback of distribution centres and the disposal of the Irish business were considered but not pursued, and a fleet sale and leaseback remains only an option. In the year to September, turnover was flat at R133.4bn, operating profit fell 28.5% and no final dividend was paid; Spar aims to lift private label to 30% of grocery and liquor sales.",
+   "impact": {
+    "direction": "mixed",
+    "magnitude": 1,
+    "horizon": "months",
+    "text": "Ruling out dilution removes one overhang for shareholders, but slow debt reduction and no dividend leave Spar dependent on a weak consumer recovery."
+   },
+   "stocks": [
+    {
+     "ticker": "SPP",
+     "name": "Spar Group",
+     "effect": "watch",
+     "why": "No dilution, but debt reduction depends on cash flow"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TimesLIVE",
+     "url": "https://www.timeslive.co.za/news/business/2026-12-28-spar-ceo-rules-out-rights-issue-amid-r5bn-debt-pile/"
     }
    ]
   },
   {
    "id": "january-petrol-rise-dec2026",
-   "title": "Latest fuel data point to a small petrol increase and a diesel cut of more than R1 a litre in January",
+   "title": "Fuel data still point to a small petrol increase and a diesel cut of more than R1 a litre on 6 January",
    "category": "Energy",
-   "published": "2026-12-27",
-   "summary": "Central Energy Fund data show over-recoveries of about 98c a litre for petrol 95 and R2.67 for wholesale diesel, before the fuel levy relief of R1 for petrol and R1.50 for diesel ends in January. That leaves petrol roughly 2c a litre higher and diesel about R1.17 cheaper. The rand's slide from about R16.40 in early November has eroded much of the expected saving.",
+   "published": "2026-12-28",
+   "summary": "Central Energy Fund data to 24 December imply petrol 95 rising about 2c a litre and petrol 93 about 11c in January once the remaining fuel levy relief of R1 a litre on petrol and R1.50 on diesel ends. Wholesale diesel is set to fall by about R1.17 (0.05% sulphur) to R1.46 (0.005% sulphur) a litre. Official prices are expected on 4 or 5 January; the AA says petrol 95 is about R5.97 a litre dearer than at the start of 2026.",
    "impact": {
     "direction": "mixed",
     "magnitude": 1,
-    "horizon": "1 month",
-    "text": "A diesel cut lowers costs for hauliers, miners and farmers, while flat to higher petrol offers motorists little relief."
+    "horizon": "weeks",
+    "text": "A diesel cut eases costs for transport, farming and mining, while a flat petrol price keeps pressure on household budgets and January inflation."
    },
    "stocks": [
     {
      "ticker": "SPG",
      "name": "Super Group",
      "effect": "up",
-     "why": "Lower diesel cuts fleet operating costs"
+     "why": "Lower diesel costs for its fleet"
+    },
+    {
+     "ticker": "SOL",
+     "name": "Sasol",
+     "effect": "watch",
+     "why": "Fuel pricing and margins"
     }
    ],
    "sources": [
+    {
+     "name": "Now in SA",
+     "url": "https://nowinsa.co.za/2026/petrol-prices-end-year-nearly-r6-higher/"
+    },
     {
      "name": "The Citizen",
      "url": "https://www.citizen.co.za/motoring/january-2027-petrol-price-shock-looms-south-africans-face-new-year-financial-squeeze/"
@@ -325,42 +399,53 @@
    ]
   },
   {
-   "id": "eskom-festive-eaf-dec2026",
-   "title": "Eskom posts its best festive-season plant availability in six years and cuts diesel spending by two-thirds",
-   "category": "Energy",
-   "published": "2026-12-21",
-   "summary": "Eskom said its energy availability factor reached 67.9%, the highest for the festive season in six years, with 581 straight days without load shedding. Diesel spending fell about 67%, saving R4.17bn compared with the same period in 2025, and Eskom aims to end load reduction entirely by March 2027.",
+   "id": "joburg-revenue-crackdown-dec28-2026",
+   "title": "Johannesburg steps up its revenue crackdown on unpaid municipal accounts as it still owes creditors about R14bn",
+   "category": "Politics",
+   "published": "2026-12-28",
+   "summary": "Johannesburg mayor Herman Mashaba launched another drive on Monday against properties with large unpaid municipal bills. The city says it collected more than R400m in arrears over the past two months and aims for more than R1bn in his first 100 days. It still owes creditors about R14bn.",
    "impact": {
     "direction": "positive",
     "magnitude": 1,
     "horizon": "months",
-    "text": "Stable power supports factory output and retail trading hours and lowers diesel costs for Eskom and business."
+    "text": "Better collections could ease the city's arrears to Eskom and creditors and improve service delivery, a modest support for property owners and lenders exposed to Johannesburg."
    },
    "stocks": [],
    "sources": [
     {
      "name": "EWN",
-     "url": "https://www.ewn.co.za/2026/12/21/eskom-hits-highest-festive-season-energy-availability-factor"
+     "url": "https://www.ewn.co.za/2026/12/28/another-revenue-collection-crackdown-set-to-be-undertaken-in-joburg"
     }
    ]
   },
   {
-   "id": "municipal-debt-eskom-dec2026",
-   "title": "Municipal debt to Eskom reaches R138bn and could top R500bn within seven years, minister warns",
-   "category": "Politics",
-   "published": "2026-12-20",
-   "summary": "Electricity Minister Kgosientsho Ramokgopa said municipalities owe Eskom R138bn and the arrears could pass R500bn within seven years without reform. The debt weighs on Eskom's finances even as its plant performance improves.",
+   "id": "coronation-sa-value-dec2026",
+   "title": "Coronation says SA shares outside precious metals look very cheap, while calling gold miners fully priced",
+   "category": "Companies",
+   "published": "2026-12-28",
+   "summary": "In its annual report, Coronation said it sees strong stock-picking opportunities in South Africa and abroad and describes SA valuations outside precious metals as very attractive. It regards JSE precious-metal shares as fully priced and many global AI hardware stocks as overvalued. Performance fees halved to R238m in the year to September, while average assets under management rose 10% to R774bn.",
    "impact": {
-    "direction": "negative",
+    "direction": "neutral",
     "magnitude": 1,
-    "horizon": "months to years",
-    "text": "Growing arrears raise the risk of further state support for Eskom, a long-run fiscal headwind for SA bonds."
+    "horizon": "months",
+    "text": "A large local manager favouring domestic shares over miners supports the case for a rotation towards SA Inc if rates and the rand stabilise."
    },
-   "stocks": [],
+   "stocks": [
+    {
+     "ticker": "CML",
+     "name": "Coronation Fund Managers",
+     "effect": "watch",
+     "why": "Performance fees halved; assets grew 10%"
+    }
+   ],
    "sources": [
     {
      "name": "Daily Investor",
-     "url": "https://dailyinvestor.com/business/170248/south-africas-electricity-supply-under-threat-and-elon-musks-warning-for-america/"
+     "url": "https://dailyinvestor.com/investing/169908/coronations-performance-fees-halve-from-r487-million-to-r238-million-as-it-shuns-gold-and-ai/"
+    },
+    {
+     "name": "The National",
+     "url": "https://thenational.co.za/news/2026-12-28-rand-hits-2026-low-as-us-strikes-on-cuba-rattle-markets/"
     }
    ]
   },
@@ -369,25 +454,25 @@
    "title": "Year-end data due on Thursday: credit growth seen slowing to 5.5% and the trade surplus widening to about R35bn",
    "category": "Economy",
    "published": "2026-12-20",
-   "summary": "Nedbank expects private sector credit growth to ease to 5.5% in November from 5.6%, with household loans at 5.3%. November's trade surplus is expected near R35bn, up from R11.6bn in October. The figures come in the same week as the Fed minutes and the end of AGOA preferences.",
+   "summary": "The Reserve Bank's November money supply and private sector credit figures and SARS's November trade balance are due on 31 December. Nedbank expects credit growth to ease to 5.5% from 5.6%, with household loans slowing to 5.3%, and the trade surplus to widen to about R35bn from R11.6bn on seasonal shifts. They are the last local data points of 2026, released in thin holiday trade.",
    "impact": {
     "direction": "neutral",
     "magnitude": 1,
     "horizon": "days",
-    "text": "A wider trade surplus would offer the rand some support, while soft credit growth signals subdued demand for bank loans."
+    "text": "A wide trade surplus would offer the rand some support, while slowing credit growth points to soft lending volumes for banks into 2027."
    },
    "stocks": [
     {
      "ticker": "SBK",
      "name": "Standard Bank",
      "effect": "watch",
-     "why": "Loan growth gauge for the sector"
+     "why": "Loan growth trends"
     },
     {
      "ticker": "FSR",
      "name": "FirstRand",
      "effect": "watch",
-     "why": "Household credit demand signal"
+     "why": "Household credit demand"
     }
    ],
    "sources": [
@@ -398,29 +483,111 @@
    ]
   },
   {
-   "id": "sun-international-ceo-exit-dec2026",
-   "title": "Sun International CEO Ulrik Bengtsson resigns with immediate effect; CFO steps in as interim chief",
-   "category": "Companies",
-   "published": "2026-12-18",
-   "summary": "Sun City owner Sun International said CEO Ulrik Bengtsson resigned with immediate effect after about 21 months in the role, by agreement with the board. CFO Norman Basthdaw will serve as interim CEO while a search for a permanent successor begins; the group started a retrenchment consultation process in September.",
+   "id": "clur-mall-rents-lag-cpi-dec2026",
+   "title": "Shopping centre rents and sales per square metre are growing slower than inflation, the Clur index shows",
+   "category": "Property",
+   "published": "2026-12-22",
+   "summary": "The Clur Shopping Centre Index for the third quarter showed trading density up 3.3% year on year and base rentals up 3.5%, both about a point below September inflation. Only community and smaller centres achieved rental growth above inflation, while KwaZulu-Natal lagged with trading density growth of 1.5%. The base rent-to-sales ratio has edged up to 6.7% since March, which Clur sees as a rising risk signal.",
    "impact": {
     "direction": "negative",
     "magnitude": 1,
-    "horizon": "weeks",
-    "text": "A sudden leadership change adds uncertainty while the group restructures and competes in online betting."
+    "horizon": "months",
+    "text": "Below-inflation rental growth limits income growth for mall-heavy REITs and leaves less room for rent escalations in 2027 lease renewals."
    },
    "stocks": [
     {
-     "ticker": "SUI",
-     "name": "Sun International",
+     "ticker": "HYP",
+     "name": "Hyprop",
      "effect": "watch",
-     "why": "Leadership gap during restructuring"
+     "why": "Mall landlord exposed to rent growth"
+    },
+    {
+     "ticker": "RES",
+     "name": "Resilient REIT",
+     "effect": "watch",
+     "why": "Retail-focused portfolio"
+    },
+    {
+     "ticker": "GRT",
+     "name": "Growthpoint",
+     "effect": "watch",
+     "why": "Large retail property exposure"
     }
    ],
    "sources": [
     {
-     "name": "Daily Investor",
-     "url": "https://dailyinvestor.com/business/170220/sun-city-owners-ceo-calls-it-quits/"
+     "name": "Bizcommunity",
+     "url": "https://bizcommunity.com/article/clur-index-flags-rising-risk-for-sa-shopping-centres-right-now-748452a"
+    },
+    {
+     "name": "Business Day",
+     "url": "https://www.businessday.co.za/bdtv/2026-12-23-watch-retail-property-rental-growth-falls-behind-inflation/"
+    }
+   ]
+  },
+  {
+   "id": "transnet-h1-loss-dec2026",
+   "title": "Transnet's half-year loss widens to R3.24bn on electricity and diesel costs, though coal rail volumes rise 7.9%",
+   "category": "Logistics",
+   "published": "2026-12-24",
+   "summary": "Transnet's loss for the six months to September widened to R3.24bn from R1.78bn, as revenue edged up to R45.5bn. Total rail volumes rose 3.4% to 84.2 million tonnes, with coal up 7.9% to 28.8 million tonnes, but iron ore railed to the coast fell 3%. Higher Eskom tariffs, disrupted oil exports, derailments and port disruptions weighed on earnings.",
+   "impact": {
+    "direction": "mixed",
+    "magnitude": 1,
+    "horizon": "months",
+    "text": "Rising coal volumes help coal exporters, but weaker iron ore railings and a deeper loss raise questions over Transnet's funding and the pace of the freight recovery."
+   },
+   "stocks": [
+    {
+     "ticker": "EXX",
+     "name": "Exxaro",
+     "effect": "up",
+     "why": "Coal rail volumes up 7.9%"
+    },
+    {
+     "ticker": "TGA",
+     "name": "Thungela",
+     "effect": "up",
+     "why": "More coal reaching Richards Bay"
+    },
+    {
+     "ticker": "KIO",
+     "name": "Kumba Iron Ore",
+     "effect": "down",
+     "why": "Iron ore railings fell 3%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The National",
+     "url": "https://thenational.co.za/news/2026-12-24-transnet-s-first-half-loss-widens-on-power-diesel-costs/"
+    }
+   ]
+  },
+  {
+   "id": "mtn-nigeria-mafab-spectrum-dec2026",
+   "title": "Nigeria's regulator gives MTN Nigeria provisional approval to take over Mafab's idle spectrum",
+   "category": "Technology",
+   "published": "2026-12-23",
+   "summary": "The Nigerian Communications Commission granted MTN Nigeria provisional approval to acquire Mafab Communications' spectrum rights for the rest of Mafab's lease, while Airtel takes over NATCOM's rights. The move is part of the regulator's 2026 to 2030 spectrum roadmap to ease 4G congestion. The price and bands were not disclosed.",
+   "impact": {
+    "direction": "positive",
+    "magnitude": 1,
+    "horizon": "months",
+    "text": "Extra spectrum should help MTN Nigeria add data capacity in its biggest market by subscribers, supporting group data revenue growth."
+   },
+   "stocks": [
+    {
+     "ticker": "MTN",
+     "name": "MTN Group",
+     "effect": "up",
+     "why": "More Nigerian data capacity"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ThisDay",
+     "url": "https://thisdaylive.com/2026/12/23/ncc-approves-mtn-airtels-acquisition-of-natcom-mafab-spectrum-licences"
     }
    ]
   }
@@ -586,7 +753,7 @@
   {
    "date": "2027-01-06",
    "event": "January fuel price adjustment as fuel levy relief ends",
-   "why": "Latest data point to petrol up about 2c and diesel down about R1.17 a litre"
+   "why": "Data to 24 December point to petrol 95 up about 2c and diesel down about R1.17 a litre; official prices due 4 or 5 January"
   },
   {
    "date": "2027-01-20",
